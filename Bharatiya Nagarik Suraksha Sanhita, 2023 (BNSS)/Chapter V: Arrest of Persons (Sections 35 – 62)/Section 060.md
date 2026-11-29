@@ -1,0 +1,33 @@
+---
+title: "Sec 60: Discharge of person apprehended"
+statute: "BNSS"
+chapter: "Chapter V: Arrest of Persons (Sections 35 – 62)"
+section: 60
+act_number: "46 of 2023"
+source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
+source_pages: [20]
+text_status: "Machine-assisted transcription of the original 2023 Gazette"
+audit_date: "2026-10-25"
+tags: ["law/bnss", "indian-law"]
+aliases:
+  - "Sec 60 BNSS"
+  - "Section 60 BNSS"
+  - "BNSS 60"
+  - "Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS)/Chapter V: Arrest of Persons (Sections 35 – 62)/Sec 60: Discharge of person apprehended"
+---
+
+# Sec 60: Discharge of person apprehended
+
+> [!info] Source and scope
+> Original enacted text: [Gazette of India, Act 46 of 2023, page 20](https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf#page=20). Formatting and line wrapping have been normalized. Compare the facsimile before quoting; later amendments, State rules, notifications and case law require separate checking.
+
+## Statutory text — original enactment
+
+> 60. No person who has been arrested by a police officer shall be discharged except on his bond, or bail bond, or under the special order of a Magistrate.
+
+## Research and navigation
+
+- Check the applicable procedural regime under [[BNSS 531|section 531]] and [[Commencement and Transitional Law]].
+- Read the [[Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS)/Total Overview|BNSS overview]] and [[Research Guide]].
+- Previous: [[BNSS 59|section 59 — Police to report apprehensions]].
+- Next: [[BNSS 61|section 61 — Power, on escape, to pursue and retake]].

@@ -1,0 +1,33 @@
+---
+title: "Sec 522: Forms"
+statute: "BNSS"
+chapter: "Chapter XXXIX: Miscellaneous (Sections 520 – 531)"
+section: 522
+act_number: "46 of 2023"
+source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
+source_pages: [155]
+text_status: "Machine-assisted transcription of the original 2023 Gazette"
+audit_date: "2026-10-25"
+tags: ["law/bnss", "indian-law"]
+aliases:
+  - "Sec 522 BNSS"
+  - "Section 522 BNSS"
+  - "BNSS 522"
+  - "Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS)/Chapter XXXIX: Miscellaneous (Sections 519 – 531)/Sec 522: Power of High Court to make rules"
+---
+
+# Sec 522: Forms
+
+> [!info] Source and scope
+> Original enacted text: [Gazette of India, Act 46 of 2023, page 155](https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf#page=155). Formatting and line wrapping have been normalized. Compare the facsimile before quoting; later amendments, State rules, notifications and case law require separate checking.
+
+## Statutory text — original enactment
+
+> 522. Subject to the power conferred by article 227 of the Constitution, the forms set forth in the Second Schedule, with such variations as the circumstances of each case require, may be used for the respective purposes therein mentioned, and if used shall be sufficient.
+
+## Research and navigation
+
+- Check the applicable procedural regime under [[BNSS 531|section 531]] and [[Commencement and Transitional Law]].
+- Read the [[Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS)/Total Overview|BNSS overview]] and [[Research Guide]].
+- Previous: [[BNSS 521|section 521 — Delivery to commanding officers of persons liable to be tried by Court-martial]].
+- Next: [[BNSS 523|section 523 — Power of High Court to make rules]].

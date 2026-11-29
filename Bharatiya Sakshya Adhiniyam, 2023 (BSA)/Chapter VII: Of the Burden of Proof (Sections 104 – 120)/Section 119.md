@@ -1,0 +1,62 @@
+---
+title: "Sec 119: Court may presume existence of certain facts"
+statute: "BSA"
+chapter: "Chapter VII: Of the Burden of Proof (Sections 104 – 120)"
+section: 119
+source: "Gazette of India, 25 December 2023, Act 47 of 2023"
+source_url: "https://meglaw.gov.in/acts/The_Bharatiya_Sakshya_Adhiniyam_No_47_of_2023.pdf"
+source_checked: "2026-10-25"
+text_version: "2023-12-25"
+tags:
+  - law/bsa
+  - indian-law
+aliases:
+  - "Sec 119 BSA"
+  - "Section 119 BSA"
+  - "BSA 119"
+  - "Bharatiya Sakshya Adhiniyam, 2023 (BSA)/Chapter VII: Of the Burden of Proof (Sections 104 – 120)/Sec 119: Presumption as to absence of consent in certain prosecution for rape"
+---
+
+# Sec 119: Court may presume existence of certain facts
+
+**Text basis:** [Gazette of India, 25 December 2023](https://meglaw.gov.in/acts/The_Bharatiya_Sakshya_Adhiniyam_No_47_of_2023.pdf), section 119. Paragraphs and line breaks are normalised; marginal headings and page furniture are omitted. Check the [India Code record](https://www.indiacode.nic.in/handle/123456789/20063) for the current statutory version and [[Bharatiya Sakshya Adhiniyam, 2023 (BSA)/Chapter XII: Repeal and Savings (Section 170)/Section 170|BSA section 170]] for transitional applicability.
+
+## Statutory extract
+
+> 119. (1) The Court may presume the existence of any fact which it thinks likely to have happened, regard being had to the common course of natural events, human conduct and public and private business, in their relation to the facts of the particular case.
+>
+> Illustrations.
+>
+> The Court may presume that—
+>
+> (a) a man who is in possession of stolen goods soon, after the theft is either the thief or has received the goods knowing them to be stolen, unless he can account for his possession;
+>
+> (b) an accomplice is unworthy of credit, unless he is corroborated in material particulars;
+>
+> (c) a bill of exchange, accepted or endorsed, was accepted or endorsed for good consideration;
+>
+> (d) a thing or state of things which has been shown to be in existence within a period shorter than that within which such things or state of things usually cease to exist, is still in existence; (e) judicial and official acts have been regularly performed;
+>
+> (f) the common course of business has been followed in particular cases; (g) evidence which could be and is not produced would, if produced, be unfavourable to the person who withholds it;
+>
+> (h) if a man refuses to answer a question which he is not compelled to answer by law, the answer, if given, would be unfavourable to him; (i) when a document creating an obligation is in the hands of the obligor, the obligation has been discharged.
+>
+> (2) The Court shall also have regard to such facts as the following, in considering whether such maxims do or do not apply to the particular case before it:— (i) as to Illustration (a)—a shop-keeper has in his bill a marked rupee soon after it was stolen, and cannot account for its possession specifically, but is continually receiving rupees in the course of his business;
+>
+> (ii) as to Illustration (b)—A, a person of the highest character, is tried for causing a man's death by an act of negligence in arranging certain machinery. B, a person of equally good character, who also took part in the arrangement, describes precisely what was done, and admits and explains the common carelessness of A and himself; (iii) as to Illustration (b)—a crime is committed by several persons. A, B and C, three of the criminals, are captured on the spot and kept apart from each other. Each gives an account of the crime implicating D, and the accounts corroborate each other in such a manner as to render previous concert highly improbable;
+>
+> (iv) as to Illustration (c)—A, the drawer of a bill of exchange, was a man of business. B, the acceptor, was a young and ignorant person, completely under A's influence; (v) as to Illustration (d)—it is proved that a river ran in a certain course five years ago, but it is known that there have been floods since that time which might change its course;
+>
+> (vi) as to Illustration (e)—a judicial act, the regularity of which is in question, was performed under exceptional circumstances; (vii) as to Illustration (f)—the question is, whether a letter was received. It is shown to have been posted, but the usual course of the post was interrupted by disturbances;
+>
+> (viii) as to Illustration (g)—a man refuses to produce a document which would bear on a contract of small importance on which he is sued, but which might also injure the feelings and reputation of his family; (ix) as to Illustration (h)—a man refuses to answer a question which he is not compelled by law to answer, but the answer to it might cause loss to him in matters unconnected with the matter in relation to which it is asked;
+>
+> (x) as to Illustration (i)—a bond is in possession of the obligor, but the circumstances of the case are such that he may have stolen it.
+
+## Application and practice
+
+The court’s power is discretionary and fact-sensitive. Subsection (2) qualifies how the illustrations operate. For an adverse inference from withheld evidence, identify availability, control and the circumstances; do not treat the illustration as an automatic substitute for proof.
+
+## Navigation
+
+[[Bharatiya Sakshya Adhiniyam, 2023 (BSA)/Total Overview|BSA overview]] · [[Bharatiya Sakshya Adhiniyam, 2023 (BSA)/Chapter VII: Of the Burden of Proof (Sections 104 – 120)/Section 118|Previous: section 118]] · [[Bharatiya Sakshya Adhiniyam, 2023 (BSA)/Chapter VII: Of the Burden of Proof (Sections 104 – 120)/Section 120|Next: section 120]]

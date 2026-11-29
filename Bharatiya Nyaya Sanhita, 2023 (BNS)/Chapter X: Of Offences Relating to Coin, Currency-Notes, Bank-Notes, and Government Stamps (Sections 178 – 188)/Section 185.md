@@ -1,0 +1,38 @@
+---
+title: "Sec 185: Erasure of mark denoting that stamp has been used"
+statute: "BNS"
+chapter: "Chapter X: Of Offences Relating to Coin, Currency-Notes, Bank-Notes, and Government Stamps (Sections 178 – 188)"
+section: 185
+tags:
+  - law/bns
+  - indian-law
+aliases:
+  - "Sec 185 BNS"
+  - "Section 185 BNS"
+  - "BNS 185"
+  - "Bharatiya Nyaya Sanhita, 2023 (BNS)/Chapter X: Of Offences Relating to Coin, Currency-Notes, Bank-Notes, and Government Stamps (Sections 178 – 188)/Sec 185: Using as genuine, forged or counterfeit currency-notes or bank-notes"
+source_url: "https://www.indiacode.nic.in/bitstream/123456789/20062/1/a202345.pdf"
+source_version: "Enacted Gazette text, 25 December 2023"
+source_collated_on: "2026-10-25"
+---
+
+# Sec 185: Erasure of mark denoting that stamp has been used
+
+> [!info] Source and version
+> Source transcription from the enacted Gazette, Act No. 45 of 2023, 25 December 2023. Formatting and line breaks are normalized; the PDF controls. [Bundled Gazette PDF](law/BNS.pdf#page=53) · [Official India Code copy](https://www.indiacode.nic.in/bitstream/123456789/20062/1/a202345.pdf). This is an enactment-text reference, not a certificate that later amendments or notifications have been consolidated.
+
+## Source transcription
+
+> 185. Whoever, fraudulently or with intent to cause loss to Government, erases or
+>      removes from a stamp issued by Government for the purpose of revenue, any mark, put or
+>      impressed upon such stamp for the purpose of denoting that the same has been used, or
+>      knowingly has in his possession or sells or disposes of any such stamp from which such
+>      mark has been erased or removed, or sells or disposes of any such stamp which he knows to
+>      have been used, shall be punished with imprisonment of either description for a term which
+>      may extend to three years, or with fine, or with both.
+
+## Research route
+
+Read the definitions and general explanations (sections 2–3), any applicable general exception (sections 14–44), and the relevant BNSS First Schedule entry for classification, bail status and trial court. Check special or local law before relying on the general code.
+
+[[Bharatiya Nyaya Sanhita, 2023 (BNS)/Total Overview|BNS chapter directory]] · [[Research Guide|Research and citation guide]] · [[Commencement and Transitional Law|Commencement and transition]]

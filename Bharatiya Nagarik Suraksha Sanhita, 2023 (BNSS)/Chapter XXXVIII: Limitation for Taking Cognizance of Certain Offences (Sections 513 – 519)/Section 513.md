@@ -1,0 +1,33 @@
+---
+title: "Sec 513: Definitions"
+statute: "BNSS"
+chapter: "Chapter XXXVIII: Limitation for Taking Cognizance of Certain Offences (Sections 513 – 519)"
+section: 513
+act_number: "46 of 2023"
+source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
+source_pages: [153]
+text_status: "Machine-assisted transcription of the original 2023 Gazette"
+audit_date: "2026-10-25"
+tags: ["law/bnss", "indian-law"]
+aliases:
+  - "Sec 513 BNSS"
+  - "Section 513 BNSS"
+  - "BNSS 513"
+  - "Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS)/Chapter XXXVIII: Limitation for Taking Cognizance of Certain Offences (Sections 513 – 518)/Sec 513: Definitions (Limitation for Taking Cognizance)"
+---
+
+# Sec 513: Definitions
+
+> [!info] Source and scope
+> Original enacted text: [Gazette of India, Act 46 of 2023, page 153](https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf#page=153). Formatting and line wrapping have been normalized. Compare the facsimile before quoting; later amendments, State rules, notifications and case law require separate checking.
+
+## Statutory text — original enactment
+
+> 513. For the purposes of this Chapter, unless the context otherwise requires, "period of limitation" means the period specified in section 514 for taking cognizance of an offence.
+
+## Research and navigation
+
+- Check the applicable procedural regime under [[BNSS 531|section 531]] and [[Commencement and Transitional Law]].
+- Read the [[Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS)/Total Overview|BNSS overview]] and [[Research Guide]].
+- Previous: [[BNSS 512|section 512 — Defect or error not to make attachment unlawful]].
+- Next: [[BNSS 514|section 514 — Bar to taking cognizance after lapse of period of limitation]].

@@ -1,0 +1,36 @@
+---
+title: "Sec 136: Assault or criminal force on grave provocation"
+statute: "BNS"
+chapter: "Chapter VI: Of Offences Affecting the Human Body (Sections 100 – 146)"
+section: 136
+tags:
+  - law/bns
+  - indian-law
+aliases:
+  - "Sec 136 BNS"
+  - "Section 136 BNS"
+  - "BNS 136"
+  - "Bharatiya Nyaya Sanhita, 2023 (BNS)/Chapter VI: Of Offences Affecting the Human Body (Sections 100 – 146)/Sec 136: Punishment for assault or criminal force otherwise than on grave provocation"
+source_url: "https://www.indiacode.nic.in/bitstream/123456789/20062/1/a202345.pdf"
+source_version: "Enacted Gazette text, 25 December 2023"
+source_collated_on: "2026-10-25"
+---
+
+# Sec 136: Assault or criminal force on grave provocation
+
+> [!info] Source and version
+> Source transcription from the enacted Gazette, Act No. 45 of 2023, 25 December 2023. Formatting and line breaks are normalized; the PDF controls. [Bundled Gazette PDF](law/BNS.pdf#page=45) · [Official India Code copy](https://www.indiacode.nic.in/bitstream/123456789/20062/1/a202345.pdf). This is an enactment-text reference, not a certificate that later amendments or notifications have been consolidated.
+
+## Source transcription
+
+> 136. Whoever assaults or uses criminal force to any person on grave and sudden
+>      provocation given by that person, shall be punished with simple imprisonment for a term
+>      which may extend to one month, or with fine which may extend to one thousand rupees, or
+>      with both.
+>      Explanation.—This section is subject to the same Explanation as section 131.
+
+## Research route
+
+Read the definitions and general explanations (sections 2–3), any applicable general exception (sections 14–44), and the relevant BNSS First Schedule entry for classification, bail status and trial court. Check special or local law before relying on the general code.
+
+[[Bharatiya Nyaya Sanhita, 2023 (BNS)/Total Overview|BNS chapter directory]] · [[Research Guide|Research and citation guide]] · [[Commencement and Transitional Law|Commencement and transition]]

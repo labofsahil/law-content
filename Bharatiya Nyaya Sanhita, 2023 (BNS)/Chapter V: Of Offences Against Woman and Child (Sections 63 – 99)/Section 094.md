@@ -1,0 +1,35 @@
+---
+title: "Sec 94: Concealment of birth by secret disposal of dead body"
+statute: "BNS"
+chapter: "Chapter V: Of Offences Against Woman and Child (Sections 63 – 99)"
+section: 94
+tags:
+  - law/bns
+  - indian-law
+aliases:
+  - "Sec 94 BNS"
+  - "Section 94 BNS"
+  - "BNS 94"
+  - "Bharatiya Nyaya Sanhita, 2023 (BNS)/Chapter V: Of Offences Against Woman and Child (Sections 63 – 99)/Sec 94: Importation of child from foreign country"
+source_url: "https://www.indiacode.nic.in/bitstream/123456789/20062/1/a202345.pdf"
+source_version: "Enacted Gazette text, 25 December 2023"
+source_collated_on: "2026-10-25"
+---
+
+# Sec 94: Concealment of birth by secret disposal of dead body
+
+> [!info] Source and version
+> Source transcription from the enacted Gazette, Act No. 45 of 2023, 25 December 2023. Formatting and line breaks are normalized; the PDF controls. [Bundled Gazette PDF](law/BNS.pdf#page=30) · [Official India Code copy](https://www.indiacode.nic.in/bitstream/123456789/20062/1/a202345.pdf). This is an enactment-text reference, not a certificate that later amendments or notifications have been consolidated.
+
+## Source transcription
+
+> 94. Whoever, by secretly burying or otherwise disposing of the dead body of a child
+>     whether such child die before or after or during its birth, intentionally conceals or endeavours
+>     to conceal the birth of such child, shall be punished with imprisonment of either description
+>     for a term which may extend to two years, or with fine, or with both.
+
+## Research route
+
+Read the definitions and general explanations (sections 2–3), any applicable general exception (sections 14–44), and the relevant BNSS First Schedule entry for classification, bail status and trial court. Check special or local law before relying on the general code.
+
+[[Bharatiya Nyaya Sanhita, 2023 (BNS)/Total Overview|BNS chapter directory]] · [[Research Guide|Research and citation guide]] · [[Commencement and Transitional Law|Commencement and transition]]

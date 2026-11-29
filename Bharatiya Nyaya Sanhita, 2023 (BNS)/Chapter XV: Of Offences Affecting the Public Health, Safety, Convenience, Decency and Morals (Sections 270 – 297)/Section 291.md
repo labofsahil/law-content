@@ -1,0 +1,36 @@
+---
+title: "Sec 291: Negligent conduct with respect to animal"
+statute: "BNS"
+chapter: "Chapter XV: Of Offences Affecting the Public Health, Safety, Convenience, Decency and Morals (Sections 270 – 297)"
+section: 291
+tags:
+  - law/bns
+  - indian-law
+aliases:
+  - "Sec 291 BNS"
+  - "Section 291 BNS"
+  - "BNS 291"
+  - "Bharatiya Nyaya Sanhita, 2023 (BNS)/Chapter XV: Of Offences Affecting the Public Health, Safety, Convenience, Decency and Morals (Sections 270 – 297)/Sec 291: Negligent conduct with respect to animal"
+source_url: "https://www.indiacode.nic.in/bitstream/123456789/20062/1/a202345.pdf"
+source_version: "Enacted Gazette text, 25 December 2023"
+source_collated_on: "2026-10-25"
+---
+
+# Sec 291: Negligent conduct with respect to animal
+
+> [!info] Source and version
+> Source transcription from the enacted Gazette, Act No. 45 of 2023, 25 December 2023. Formatting and line breaks are normalized; the PDF controls. [Bundled Gazette PDF](law/BNS.pdf#page=76) · [Official India Code copy](https://www.indiacode.nic.in/bitstream/123456789/20062/1/a202345.pdf). This is an enactment-text reference, not a certificate that later amendments or notifications have been consolidated.
+
+## Source transcription
+
+> 291. Whoever knowingly or negligently omits to take such measures with any animal
+>      in his possession as is sufficient to guard against any probable danger to human life, or any
+>      probable danger of grievous hurt from such animal, shall be punished with imprisonment of
+>      either description for a term which may extend to six months, or with fine which may extend
+>      to five thousand rupees, or with both.
+
+## Research route
+
+Read the definitions and general explanations (sections 2–3), any applicable general exception (sections 14–44), and the relevant BNSS First Schedule entry for classification, bail status and trial court. Check special or local law before relying on the general code.
+
+[[Bharatiya Nyaya Sanhita, 2023 (BNS)/Total Overview|BNS chapter directory]] · [[Research Guide|Research and citation guide]] · [[Commencement and Transitional Law|Commencement and transition]]
