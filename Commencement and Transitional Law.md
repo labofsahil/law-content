@@ -1,44 +1,56 @@
 ---
 title: "Commencement and Transitional Law"
+domain: "guide"
+content_type: "research-guide"
+source_url: "https://www.indiacode.nic.in/"
+reviewed_on: "2026-12-22"
 tags:
-  - indian-law
-  - commencement
-  - research-guide
+  - "indian-law"
+  - "commencement"
+  - "research-guide"
+  - "transition"
 ---
 
 # Commencement and Transitional Law
 
-Do not select the governing law solely from the date of the FIR or the date on which a note is read. Analyse substantive criminal liability, criminal procedure and evidence separately.
+Do not select the governing law solely from the date of an FIR or the date on which a note is read. Analyse **substantive liability**, **procedure**, and **evidence** separately — and check parallel transitions across labour, direct tax, data protection, mediation, and State rules.
 
-## Commencement notifications
+## 2023 criminal law commencement notifications
 
-The Central Government's notifications dated **23 February 2024** appointed **1 July 2024** as follows. The notifications are reproduced in this [official government compilation](https://hajcommittee.gov.in/uploads/assets/3-new-criminal-laws.pdf).
+The Central Government's notifications dated **23 February 2024** appointed **1 July 2024** as follows (reproduced in this [official government compilation](https://hajcommittee.gov.in/uploads/assets/3-new-criminal-laws.pdf)):
 
-| Law  | Notification                                                                             | Express qualification                                                                                                                                       |
-| ---- | ---------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| BNS  | [S.O. 850(E)](https://hajcommittee.gov.in/uploads/assets/3-new-criminal-laws.pdf)        | Excludes section 106(2). Its enactment does not itself establish that it has commenced. Check for any later commencement notification before relying on it. |
-| BNSS | [S.O. 848(E)](https://hajcommittee.gov.in/uploads/assets/3-new-criminal-laws.pdf#page=5) | Excludes the First Schedule entry relating to BNS section 106(2). Section 1 also contains territorial qualifications.                                       |
-| BSA  | [S.O. 849(E)](https://hajcommittee.gov.in/uploads/assets/3-new-criminal-laws.pdf)        | Appoints 1 July 2024; read the pending-proceeding saving in section 170.                                                                                    |
+| Law | Notification | Express qualification |
+| --- | --- | --- |
+| BNS | [S.O. 850(E)](https://hajcommittee.gov.in/uploads/assets/3-new-criminal-laws.pdf) | Excludes **section 106(2)** (still unnotified as of late 2026). Check [eGazette](https://egazette.gov.in/) before asserting it is in force. |
+| BNSS | [S.O. 848(E)](https://hajcommittee.gov.in/uploads/assets/3-new-criminal-laws.pdf#page=5) | Excludes the First Schedule entry relating to BNS section 106(2). Check [[Section 1 BNSS]] territorial qualifications. |
+| BSA | [S.O. 849(E)](https://hajcommittee.gov.in/uploads/assets/3-new-criminal-laws.pdf) | Appoints 1 July 2024; read the pending-proceeding saving in [[Section 170 BSA]]. |
 
-This table records the initial notifications. It does not certify the absence of later notifications, amendments or local implementation measures.
+## Three separate criminal transition questions
 
-## Three separate questions
+| Question | Starting point | Practical consequence |
+| --- | --- | --- |
+| Which substantive offence and punishment apply? | [[Article 20]](1), [[Section 358 BNS]], date/nature of conduct, special laws | Repeal preserves accrued liabilities and proceedings. Greater penalties cannot be imposed retrospectively; continuing conduct needs act-by-act analysis. |
+| Which procedural code governs the proceeding? | [[Section 531 BNSS]](2)(a) | Appeals, applications, trials, inquiries, or investigations pending immediately before 1 July 2024 remain governed by the CrPC saving. Verify High Court precedent for fresh post-commencement appeals/petitions. |
+| Which evidence enactment applies? | [[Section 170 BSA]](2) | Pending applications, trials, inquiries, investigations, proceedings, or appeals are covered by the IEA saving. Do not equate document creation date with the governing evidence statute. |
 
-| Question                                        | Starting point                                                                                                  | Practical consequence                                                                                                                                                                                                       |
-| ----------------------------------------------- | --------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Which substantive offence and punishment apply? | [[Article 20]](1), [[Section 358 BNS]], the date and nature of the alleged conduct, and applicable special laws | Repeal preserves liabilities and proceedings as provided by the saving. A later offence or greater penalty cannot simply be imposed retrospectively. Continuing conduct and beneficial changes require separate analysis.   |
-| Which procedural code governs the proceeding?   | [[Section 531 BNSS]], especially subsection (2)(a)                                                              | An appeal, application, trial, inquiry or investigation pending immediately before commencement is covered by the express CrPC saving. Identify what was pending and consult binding interpretation for the stage in issue. |
-| Which evidence enactment applies?               | [[Section 170 BSA]](2)                                                                                          | A pending application, trial, inquiry, investigation, proceeding or appeal is covered by the express Indian Evidence Act saving. Do not equate the date a document was created with the governing evidence law.             |
+For detailed guidance, see [[Criminal Transition and Schedules/Repeal, Savings and Retrospectivity|Repeal, Savings and Retrospectivity]], [[Criminal Transition and Schedules/BNS-IPC Concordance Framework|BNS–IPC Concordance]], [[Criminal Transition and Schedules/BNSS-CrPC Concordance Framework|BNSS–CrPC Concordance]], and [[Criminal Transition and Schedules/BSA-IEA Concordance Framework|BSA–IEA Concordance]]. The [[Civil, Commercial and General Laws/General Clauses Act, 1897|General Clauses Act, 1897]] (section 6 and section 8) also governs repeal effects and references to repealed enactments.
 
-The [General Clauses Act, 1897, section 6](https://www.indiacode.nic.in/handle/123456789/2328) is also relevant to the effect of repeal, subject to the particular enactment and any contrary intention. Record the provision and authority supporting the transition conclusion rather than assuming that every old section has an exact new equivalent.
+## Other major staggered / recent transitions to check (as of Dec 2026)
+
+| Statute / regime | Headline status | Portal note |
+| --- | --- | --- |
+| **Four Labour Codes (2019–2020)** | Commenced **21 November 2025**; final Central Rules notified **8 May 2026**; State-level rules vary by State | [[Personal, Labour, Tax and Corporate/Four New Labour Codes (2019-2020)\|Four New Labour Codes]] |
+| **Income-tax Act, 2025** | Commenced **1 April 2026** replacing the 1961 Act (*Tax Year* + Income-tax Rules, 2026); earlier Assessment Years remain under transitional/1961 provisions | [[Personal, Labour, Tax and Corporate/Income-tax Act, 2025 (Overview)\|Income-tax Act, 2025]] |
+| **DPDP Act, 2023 & Rules, 2025** | DPDP Rules notified **13 November 2025** with phased enforcement milestones into 2026–2027 | [[Central Special Acts/Digital Personal Data Protection Act, 2023\|DPDP Act, 2023]] |
+| **Mediation Act, 2023** | Partially in force; verify which operational sections have been notified | [[Civil, Commercial and General Laws/Mediation Act, 2023\|Mediation Act, 2023]] |
+| **Waqf (Amendment) Act, 2025 (UMEED Act)** | Enacted April 2025; verify ongoing Supreme Court orders and status of challenged clauses | [[Personal, Labour, Tax and Corporate/Waqf (Amendment) Act, 2025 (UMEED Act)\|Waqf / UMEED Act]] |
 
 ## Case chronology checklist
 
-- Identify the dates of the alleged conduct, including any continuing offence or multiple acts.
-- Record the FIR, investigation, cognizance, application, inquiry, trial and appeal chronology as relevant.
-- Identify the precise pending matter at commencement and the wording of each saving clause.
-- Check special statutes, territorial application, State amendments, rules and notifications relevant to the forum.
-- Compare both versions of a provision before applying an IPC, CrPC or Indian Evidence Act judgment to a BNS, BNSS or BSA issue.
-- Explain the conclusion separately for liability, procedure and proof; retain copies of the official text and current authorities used.
+- Record alleged act dates (including continuing offences or multiple transactions).
+- Record FIR, investigation, cognizance, application, inquiry, trial, and appeal dates.
+- Identify the exact pending matter at the relevant commencement cutoff and the governing saving clause.
+- Check special statutes, territorial qualifications, State amendments, High Court rules, and State Gazette notifications.
+- Compare both statutory versions before applying legacy IPC/CrPC/IEA, 1961 Income-tax, or legacy labour-law precedent.
 
-Return to [[index|the law collection]] or consult [[Research Guide|sources and research method]].
+Return to [[index|Indian Law Reference Portal]] or consult [[Research Guide]].

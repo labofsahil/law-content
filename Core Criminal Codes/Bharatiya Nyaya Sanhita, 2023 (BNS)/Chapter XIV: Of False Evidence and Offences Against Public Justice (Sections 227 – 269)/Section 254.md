@@ -1,0 +1,46 @@
+---
+title: "Sec 254: Penalty for harbouring robbers or dacoits"
+permalink: "bharatiya-nyaya-sanhita,-2023-(bns)/chapter-xiv-of-false-evidence-and-offences-against-public-justice-(sections-227-–-269)/section-254"
+domain: "criminal-codes"
+content_type: "enacted-text"
+statute: "BNS"
+chapter: "Chapter XIV: Of False Evidence and Offences Against Public Justice (Sections 227 – 269)"
+section: 254
+source_url: "https://www.indiacode.nic.in/bitstream/123456789/20062/1/a202345.pdf"
+source_version: "Enacted Gazette text, 25 December 2023"
+source_collated_on: "2026-10-25"
+reviewed_on: "2026-10-25"
+tags:
+  - "law/bns"
+  - "indian-law"
+aliases:
+  - "Sec 254 BNS"
+  - "Section 254 BNS"
+  - "BNS 254"
+  - "Bharatiya Nyaya Sanhita, 2023 (BNS)/Chapter XIV: Of False Evidence and Offences Against Public Justice (Sections 227 – 269)/Sec 254: Public servant disobeying direction of law with intent to save person from punishment or property from forfeiture"
+---
+
+# Sec 254: Penalty for harbouring robbers or dacoits
+
+> [!info] Source and version
+> Source transcription from the enacted Gazette, Act No. 45 of 2023, 25 December 2023. Formatting and line breaks are normalized; the PDF controls. [Bundled Gazette PDF](../../../law/BNS.pdf#page=70) · [Official India Code copy](https://www.indiacode.nic.in/bitstream/123456789/20062/1/a202345.pdf). This is an enactment-text reference, not a certificate that later amendments or notifications have been consolidated.
+
+## Source transcription
+
+> 254. Whoever, knowing or having reason to believe that any persons are about to
+>      commit or have recently committed robbery or dacoity, harbours them or any of them, with
+>      the intention of facilitating the commission of such robbery or dacoity, or of screening
+>      them or any of them from punishment, shall be punished with rigorous imprisonment for a
+>      term which may extend to seven years, and shall also be liable to fine.
+>
+> Explanation.—For the purposes of this section it is immaterial whether the robbery
+> or dacoity is intended to be committed, or has been committed, within or without India.
+>
+> Exception.—The provisions of this section do not extend to the case in which the
+> harbour is by the spouse of the offender.
+
+## Research route
+
+Read the definitions and general explanations (sections 2–3), any applicable general exception (sections 14–44), and the relevant BNSS First Schedule entry for classification, bail status and trial court. Check special or local law before relying on the general code.
+
+[[Core Criminal Codes/Bharatiya Nyaya Sanhita, 2023 (BNS)/Total Overview|BNS chapter directory]] · [[Research Guide|Research and citation guide]] · [[Commencement and Transitional Law|Commencement and transition]]

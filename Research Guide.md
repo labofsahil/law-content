@@ -1,56 +1,64 @@
 ---
 title: "Research Guide"
+domain: "guide"
+content_type: "research-guide"
+source_url: "https://www.indiacode.nic.in/"
+reviewed_on: "2026-12-22"
 tags:
-  - indian-law
-  - research-guide
+  - "indian-law"
+  - "research-guide"
 aliases:
   - "Sources and Research Method"
 ---
 
 # Research Guide
 
-Use this collection to find provisions and frame legal questions. Resolve the applicable version of the law and check the official source before quoting a provision or relying on a deadline, punishment, classification or remedy.
+Use this portal to identify applicable provisions, State/local variations, and procedural checklists. Always resolve the governing version of the law and verify the official primary source before quoting text or relying on a deadline, punishment, stamp rate, or remedy.
 
 ## Source priority
 
-| Material                                        | Preferred source and use                                                                                                                                                                               |
-| ----------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Enacted text, amendments and commencement       | [Gazette of India](https://egazette.gov.in/) and [India Code](https://www.indiacode.nic.in/). Read the commencement and saving provisions as well as the section in issue.                             |
-| Constitution                                    | [Legislative Department's official Constitution collection](https://legislative.gov.in/constitution-of-india/). Distinguish an amendment's enactment from the commencement of each relevant provision. |
-| Supreme Court judgments                         | [Supreme Court](https://www.sci.gov.in/) and [eSCR](https://scr.sci.gov.in/). Read the full judgment, separate opinions and operative directions.                                                      |
-| High Court authority and local procedure        | The relevant High Court's official judgments, rules and notifications, together with State Gazettes and the applicable statute.                                                                        |
-| Cross-reference tables and secondary commentary | Use to locate possible equivalents and issues; verify the legislation and judgment itself before adopting a proposition.                                                                               |
+| Material | Preferred primary source and use |
+| --- | --- |
+| Enacted Central text, amendments and commencement | [Gazette of India](https://egazette.gov.in/) and [India Code](https://www.indiacode.nic.in/). Read commencement and savings clauses alongside the section in issue. |
+| Constitution | [Legislative Department's official Constitution collection](https://legislative.gov.in/constitution-of-india/). Check amendment commencement and judicial-status footnotes. |
+| State Acts, rules, stamps and local notifications | Official State Gazette, State Legislature/Law Department portal, and State Acts section on [India Code](https://www.indiacode.nic.in/). |
+| Supreme Court judgments | [Supreme Court of India](https://www.sci.gov.in/) and [eSCR](https://scr.sci.gov.in/). Read the full judgment, separate opinions, and operative directions. |
+| High Court judgments and local rules | Official High Court website, Criminal/Civil Rules of Practice, Original Side rules, and eCourts/DCourts services. |
+| Concordances and secondary commentary | Use to locate candidate equivalents and issues; verify both statutory texts and current case law before adopting any proposition. |
 
-The repository also includes the source PDFs: [BNS](law/BNS.pdf), [BNSS](law/BNSS.pdf), [BSA](law/BSA.pdf) and [Constitution](law/Constitution.pdf). These are reference editions, not automatically updated consolidations. Individual notes identify additional official sources where used.
+See [[Courts and Practice Desks/Official Legal Portals and Citators|Official Legal Portals and Citators]] for the consolidated portal directory and [[Courts and Practice Desks/Legal Abbreviations and Citation Guide|Legal Abbreviations and Citation Guide]] for citation hygiene.
 
-## Read the note labels
+The repository also bundles four reference PDFs: [BNS](law/BNS.pdf), [BNSS](law/BNSS.pdf), [BSA](law/BSA.pdf), and [Constitution](law/Constitution.pdf). These are snapshot reference editions, not auto-updated consolidations.
 
-- **Source transcription** means text extracted from the identified edition. The official typeset source controls punctuation, layout, tables, illustrations and completeness. It does not establish that the source is current for the case date.
-- **Editorial summary or practice note** is explanation, not statutory language. Constitutional notes in this collection summarise selected provisions; they do not reproduce the complete Constitution.
-- **Authority under an earlier enactment** needs a reasoned comparison of the old and new provisions. A pre-2024 judgment cannot have interpreted a provision first enacted in 2023 and commenced in 2024.
+## Read the portal labels
 
-## Check a legal proposition
+- **Enacted text** (`enacted-text`) — machine-assisted or reconstructed transcription from the identified Gazette edition for BNS, BNSS, and BSA sections. The official typeset Gazette controls punctuation, tables, illustrations, and completeness.
+- **Schedule guide** (`schedule-guide`) — structured reading guide to a statutory Schedule (such as the BSA Schedule certificate or BNSS First/Second Schedules).
+- **Editorial summary** (`editorial-summary`) — concise analytical overview of Constitutional provisions, Central Special Acts, Civil/Commercial laws, Labour/Tax/Corporate laws, or State special-act deep dives. Not statutory wording.
+- **State/UT dossier** (`jurisdiction-dossier`) — jurisdiction map covering High Court seats/benches, major local enactments, and local-law checks for each of India's 28 States and 8 Union Territories.
+- **Practice desk** (`practice-desk`) — operational checklist and matrix for filing, bail, remand, arrest, electronic evidence, limitation, or remedies.
+- **Authority under an earlier enactment** — requires reasoned comparison of the repealed and new provisions before applying pre-2024 judgments to BNS, BNSS, or BSA.
 
-1. **Text and version:** identify the exact subsection, proviso, explanation, illustration and Schedule entry. Check the applicable commencement, amendment and saving provisions.
-2. **Authority:** verify the case name, court, date, citation, paragraph and bench strength. Distinguish the ratio from observations and party submissions.
-3. **Continuing validity:** check later larger-bench decisions, reviews, stays and legislative changes. A familiar case name is not a completed citation check.
-4. **Application:** state the material facts, any statutory preconditions, exceptions and the relief the authority actually supports.
+## Check a legal proposition (4 steps)
+
+1. **Text, jurisdiction and version:** exact subsection, proviso, Explanation, Illustration, Schedule entry, State amendment, and commencement notification.
+2. **Authority:** case name, court, date, citation / neutral citation (`INSC` / High Court), pinpoint paragraph, and bench strength. Distinguish ratio from observations.
+3. **Continuing validity:** subsequent larger-bench decisions, reviews, stays, statutory amendments, or pending constitutional challenges.
+4. **Application:** material facts, statutory preconditions, special-law overrides, limitation, forum, and exact relief supported.
 
 ## Common research errors to avoid
 
-| Issue                    | Required distinction                                                                                                                                                                                          |
-| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Criminal procedure       | A cognizable offence does not make arrest automatic; identify the conditions and safeguards authorising arrest.                                                                                               |
-| Bail                     | Separate bailable-offence release, regular bail, anticipatory bail, default bail and undertrial detention relief. Each has its own conditions; special statutes may add restrictions.                         |
-| Electronic evidence      | Separate relevance, the applicable mode of proof, certificate requirements, authenticity, chain of custody and weight. A hash value alone does not decide admissibility or prove truth.                       |
-| Burden of proof          | The prosecution's general burden, an accused's reliance on an exception and facts especially within a person's knowledge involve different rules. Do not assume every burden shifts or has the same standard. |
-| Constitutional remedies  | Article 32 concerns enforcement of fundamental rights; Article 226 has a wider textual reach. Maintainability and the appropriate forum require separate analysis.                                            |
-| Quashing and compounding | High Court inherent jurisdiction under BNSS section 528 and statutory compounding under section 359 are distinct. A settlement does not automatically terminate every criminal proceeding.                    |
+| Issue | Required distinction |
+| --- | --- |
+| Criminal procedure | A cognizable offence does not make arrest automatic; verify statutory necessity, safeguards, and written grounds. |
+| State & local laws | Criminal law, land, rent, stamp duty, excise, police powers, and Labour Code rules vary materially across States and UTs. |
+| Bail | Separate bailable-offence release, regular bail, anticipatory bail, default bail, undertrial maximum detention, and special-law twin-test bars. |
+| Electronic evidence | Separate relevance, mode of proof (primary vs secondary), [[Section 63 BSA]] + [[BSA Schedule]] certificates, authenticity, chain of custody, and weight. |
+| Constitutional remedies | [[Article 32]] enforces fundamental rights; [[Article 226]] has wider reach; [[Article 227]] is superintendence; [[Section 528 BNSS]] is statutory inherent power. |
+| Recent statutory transitions | Verify effective dates separately for BNS s.106(2) (deferred), the four Labour Codes (Nov 2025; State rules varying), Income-tax Act 2025 (Apr 2026), DPDP Rules 2025 (phased), Mediation Act 2023 (partial), and Waqf/UMEED Act 2025 (under judicial review). |
 
-## Coverage and review limits
+## Coverage and audit limits
 
-The statutory collection has a note for each numbered section of the three 2023 enactments. The BSA Schedule has a separate guide; the BNSS Schedules must also be consulted for classifications and forms. The Constitution collection contains the Preamble and **36 selected article notes**, not all articles, Schedules or amendments.
+This portal covers all numbered sections of **BNS (358)**, **BNSS (531)**, and **BSA (170 + Schedule)**; the **Constitution Preamble + 36 selected articles**; **28 States + 8 UTs** with 11 cross-state deep dives; and curated editorial guides across Central Special Acts, Civil/Commercial laws, Personal/Labour/Tax/Corporate frameworks, and Courts/Practice Desks.
 
-The editorial audit corrected source and organisation problems, replaced placeholder comparisons and differentiated statutory material from commentary. It does **not** represent an exhaustive citator search, certification of all post-enactment changes, verification of every State rule or a case-specific opinion. Use [[Commencement and Transitional Law|the transition guide]] and the current primary authorities for the matter in hand.
-
-Return to [[index|the law collection]].
+It does **not** constitute an exhaustive citator, a complete consolidation of every State Gazette notification or High Court amendment, or legal advice for any specific matter. Return to [[index|Indian Law Reference Portal]] or [[Commencement and Transitional Law]].
