@@ -8,7 +8,6 @@ chapter: "Chapter XXXIII: Transfer of Criminal Cases (Sections 446 – 452)"
 section: 450
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [137]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,7 +30,7 @@ aliases:
 ## Statutory text — original enactment
 
 > 450. (1) Any Chief Judicial Magistrate may withdraw any case from, or recall any case which he has made over to, any Magistrate subordinate to him, and may inquire into or try such case himself, or refer it for inquiry or trial to any other such Magistrate competent to inquire into or try the same.
-
+>
 > (2) Any Judicial Magistrate may recall any case made over by him under sub-section (2) of section 212 to any other Magistrate and may inquire into or try such cases himself.
 
 ## Research and navigation

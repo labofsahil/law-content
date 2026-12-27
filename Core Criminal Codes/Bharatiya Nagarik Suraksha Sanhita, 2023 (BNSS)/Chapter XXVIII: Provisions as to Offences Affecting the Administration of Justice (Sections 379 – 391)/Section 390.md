@@ -8,7 +8,6 @@ chapter: "Chapter XXVIII: Provisions as to Offences Affecting the Administration
 section: 390
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [120, 121]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,11 +30,11 @@ aliases:
 ## Statutory text — original enactment
 
 > 390. (1) Any person sentenced by any Court other than a High Court under section 383, section 384, section 388, or section 389 may, notwithstanding anything contained in this Sanhita appeal to the Court to which decrees or orders made in such Court are ordinarily appealable.
-
+>
 > (2) The provisions of Chapter XXXI shall, so far as they are applicable, apply to appeals under this section, and the Appellate Court may alter or reverse the finding, or reduce or reverse the sentence appealed against.
-
+>
 > (3) An appeal from such conviction by a Court of Small Causes shall lie to the Court of Session for the sessions division within which such Court is situate.
-
+>
 > (4) An appeal from such conviction by any Registrar or Sub-Registrar deemed to be a Civil Court by virtue of a direction issued under section 386 shall lie to the Court of Session for the sessions division within which the office of such Registrar or Sub-Registrar is situate.
 
 ## Research and navigation

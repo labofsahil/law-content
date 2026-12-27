@@ -8,7 +8,6 @@ chapter: "Chapter XXXVIII: Limitation for Taking Cognizance of Certain Offences 
 section: 517
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [154]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,7 +30,7 @@ aliases:
 ## Statutory text — original enactment
 
 > 517. Where the period of limitation expires on a day when the Court is closed, the Court may take cognizance on the day on which the Court reopens.
-
+>
 > Explanation.—A Court shall be deemed to be closed on any day within the meaning of this section, if, during its normal working hours, it remains closed on that day.
 
 ## Research and navigation

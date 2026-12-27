@@ -8,7 +8,6 @@ chapter: "Chapter XVI: Complaints to Magistrates (Sections 223 – 226)"
 section: 224
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [73]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,9 +30,9 @@ aliases:
 ## Statutory text — original enactment
 
 > 224. If the complaint is made to a Magistrate who is not competent to take cognizance of the offence, he shall,—
-
+>
 > (a) if the complaint is in writing, return it for presentation to the proper Court with an endorsement to that effect;
-
+>
 > (b) if the complaint is not in writing, direct the complainant to the proper Court.
 
 ## Research and navigation

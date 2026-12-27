@@ -8,7 +8,6 @@ chapter: "Chapter XIV: Jurisdiction of the Criminal Courts in Inquiries and Tria
 section: 198
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [65]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,11 +30,11 @@ aliases:
 ## Statutory text — original enactment
 
 > 198. (a) When it is uncertain in which of several local areas an offence was committed; or
-
+>
 > (b) where an offence is committed partly in one local area and partly in another; or
-
+>
 > (c) where an offence is a continuing one, and continues to be committed in more local areas than one; or
-
+>
 > (d) where it consists of several acts done in different local areas, it may be inquired into or tried by a Court having jurisdiction over any of such local areas.
 
 ## Research and navigation

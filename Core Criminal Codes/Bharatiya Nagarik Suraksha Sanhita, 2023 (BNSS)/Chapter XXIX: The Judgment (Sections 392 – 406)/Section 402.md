@@ -8,7 +8,6 @@ chapter: "Chapter XXIX: The Judgment (Sections 392 – 406)"
 section: 402
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [126]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,9 +30,9 @@ aliases:
 ## Statutory text — original enactment
 
 > 402. Where in any case the Court could have dealt with,—
-
+>
 > (a) an accused person under section 401 or under the provisions of the Probation of Offenders Act, 1958; or
-
+>
 > (b) a youthful offender under the Juvenile Justice (Care and Protection of Children) Act, 2015 or any other law for the time being in force for the treatment, training or rehabilitation of youthful offenders, but has not done so, it shall record in its judgment the special reasons for not having done so.
 
 ## Research and navigation

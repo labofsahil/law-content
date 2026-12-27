@@ -8,7 +8,6 @@ chapter: "Chapter XXXIV: Execution, Suspension, Remission and Commutation of Sen
 section: 468
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [141]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,7 +30,7 @@ aliases:
 ## Statutory text — original enactment
 
 > 468. Where an accused person has, on conviction, been sentenced to imprisonment for a term, not being imprisonment in default of payment of fine, the period of detention, if any, undergone by him during the investigation, inquiry or trial of the same case and before the date of such conviction, shall be set off against the term of imprisonment imposed on him on such conviction, and the liability of such person to undergo imprisonment on such conviction shall be restricted to the remainder, if any, of the term of imprisonment imposed on him:
-
+>
 > Provided that in cases referred to in section 475, such period of detention shall be set off against the period of fourteen years referred to in that section.
 
 ## Research and navigation

@@ -4,7 +4,7 @@ permalink: "bharatiya-nagarik-suraksha-sanhita,-2023-(bnss)/total-overview"
 domain: "criminal-codes"
 content_type: "research-guide"
 statute: "BNSS"
-act_number: "46 of 2023"
+act_number: "Act No. 46 of 2023"
 total_chapters: 39
 total_sections: 531
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"

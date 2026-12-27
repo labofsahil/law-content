@@ -1,11 +1,14 @@
 ---
 title: "Section {{section_number}} {{statute_name}}: {{official_heading}}"
 draft: true
+domain: "criminal-codes"
+content_type: "{{enacted-text_or_editorial-summary}}"
 statute: "{{BNS_or_BNSS_or_BSA}}"
 section: "{{section_number}}"
 chapter: "{{verified_chapter}}"
 source_url: "{{official_source_url}}"
 source_edition: "{{edition_or_consolidation_date}}"
+reviewed_on: "{{YYYY-MM-DD}}"
 review_status: "draft — sources and application require verification"
 tags:
   - indian-law

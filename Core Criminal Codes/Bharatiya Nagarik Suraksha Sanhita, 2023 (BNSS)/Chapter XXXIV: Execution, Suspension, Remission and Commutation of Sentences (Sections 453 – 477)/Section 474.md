@@ -8,7 +8,6 @@ chapter: "Chapter XXXIV: Execution, Suspension, Remission and Commutation of Sen
 section: 474
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [143]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,15 +30,15 @@ aliases:
 ## Statutory text — original enactment
 
 > 474. The appropriate Government may, without the consent of the person sentenced, commute—
-
+>
 > (a) a sentence of death, for imprisonment for life;
-
+>
 > (b) a sentence of imprisonment for life, for imprisonment for a term not less than seven years;
-
+>
 > (c) a sentence of imprisonment for seven years or more, for imprisonment for a term not less than three years;
-
+>
 > (d) a sentence of imprisonment for less than seven years, for fine;
-
+>
 > (e) a sentence of rigorous imprisonment, for simple imprisonment for any term to which that person might have been sentenced.
 
 ## Research and navigation

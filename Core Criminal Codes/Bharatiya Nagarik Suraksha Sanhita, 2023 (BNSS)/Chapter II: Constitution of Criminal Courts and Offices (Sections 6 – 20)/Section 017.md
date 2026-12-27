@@ -8,7 +8,6 @@ chapter: "Chapter II: Constitution of Criminal Courts and Offices (Sections 6 â€
 section: 17
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [7]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,7 +30,7 @@ aliases:
 ## Statutory text â€” original enactment
 
 > 17. (1) All Executive Magistrates shall be subordinate to the District Magistrate, and every Executive Magistrate (other than the Sub-divisional Magistrate) exercising powers in a sub-division shall also be subordinate to the Sub-divisional Magistrate, subject, to the general control of the District Magistrate.
-
+>
 > (2) The District Magistrate may, from time to time, make rules or give special orders, consistent with this Sanhita, as to the distribution or allocation of business among the Executive Magistrates subordinate to him.
 
 ## Research and navigation

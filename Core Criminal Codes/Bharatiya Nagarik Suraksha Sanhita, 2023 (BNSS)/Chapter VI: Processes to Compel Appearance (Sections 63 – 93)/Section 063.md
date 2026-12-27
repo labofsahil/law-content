@@ -8,7 +8,6 @@ chapter: "Chapter VI: Processes to Compel Appearance (Sections 63 – 93)"
 section: 63
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [20]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,9 +30,9 @@ aliases:
 ## Statutory text — original enactment
 
 > 63. Every summons issued by a Court under this Sanhita shall be,—
-
+>
 > (i) in writing, in duplicate, signed by the presiding officer of such Court or by such other officer as the High Court may, from time to time, by rule direct, and shall bear the seal of the Court; or
-
+>
 > (ii) in an encrypted or any other form of electronic communication and shall bear the image of the seal of the Court or digital signature.
 
 ## Research and navigation

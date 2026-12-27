@@ -8,7 +8,6 @@ chapter: "Chapter II: Constitution of Criminal Courts and Offices (Sections 6 â€
 section: 9
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [5]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,11 +30,11 @@ aliases:
 ## Statutory text â€” original enactment
 
 > 9. (1) In every district there shall be established as many Courts of Judicial Magistrates of the first class and of the second class, and at such places, as the State Government may, after consultation with the High Court, by notification, specify:
-
+>
 > Provided that the State Government may, after consultation with the High Court, establish, for any local area, one or more Special Courts of Judicial Magistrates of the first class or of the second class to try any particular case or particular class of cases, and where any such Special Court is established, no other Court of Magistrate in the local area shall have jurisdiction to try any case or class of cases for the trial of which such Special Court of Judicial Magistrate has been established.
-
+>
 > (2) The presiding officers of such Courts shall be appointed by the High Court.
-
+>
 > (3) The High Court may, whenever it appears to it to be expedient or necessary, confer the powers of a Judicial Magistrate of the first class or of the second class on any member of the Judicial Service of the State, functioning as a Judge in a Civil Court.
 
 ## Research and navigation

@@ -8,7 +8,6 @@ chapter: "Chapter XIV: Jurisdiction of the Criminal Courts in Inquiries and Tria
 section: 208
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [67]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,11 +30,11 @@ aliases:
 ## Statutory text — original enactment
 
 > 208. When an offence is committed outside India—
-
+>
 > (a) by a citizen of India, whether on the high seas or elsewhere; or
-
+>
 > (b) by a person, not being such citizen, on any ship or aircraft registered in India, he may be dealt with in respect of such offence as if it had been committed at any place within India at which he may be found or where the offence is registered in India:
-
+>
 > Provided that notwithstanding anything in any of the preceding sections of this Chapter, no such offence shall be inquired into or tried in India except with the previous sanction of the Central Government.
 
 ## Research and navigation

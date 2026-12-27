@@ -5,7 +5,7 @@ content_type: "jurisdiction-dossier"
 jurisdiction_type: "union-territory"
 jurisdiction_code: "LD"
 capital: "Kavaratti"
-high_court: "Kerala High Court"
+high_court: "High Court of Kerala"
 source_url: "https://www.indiacode.nic.in/"
 reviewed_on: "2026-12-22"
 tags:

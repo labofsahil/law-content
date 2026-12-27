@@ -8,7 +8,6 @@ chapter: "Chapter XXV: Evidence in Inquiries and Trials (Sections 307 – 336)"
 section: 322
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [97]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,7 +30,7 @@ aliases:
 ## Statutory text — original enactment
 
 > 322. (1) The parties to any proceeding under this Sanhita in which a commission is issued may respectively forward any interrogatories in writing which the Court or Magistrate directing the commission may think relevant to the issue, and it shall be lawful for the Magistrate, Court or officer to whom the commission, is directed, or to whom the duty of executing it is delegated, to examine the witness upon such interrogatories.
-
+>
 > (2) Any such party may appear before such Magistrate, Court or Officer by an advocate, or if not in custody, in person, and may examine, cross-examine and re-examine the said witness.
 
 ## Research and navigation

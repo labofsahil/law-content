@@ -8,7 +8,6 @@ chapter: "Chapter XXXV: Provisions as to Bail and Bonds (Sections 478 – 496)"
 section: 489
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [148]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,9 +30,9 @@ aliases:
 ## Statutory text — original enactment
 
 > 489. (1) All or any sureties for the attendance and appearance of a person released on bail may at any time apply to a Magistrate to discharge the bond, either wholly or so far as relates to the applicants.
-
+>
 > (2) On such application being made, the Magistrate shall issue his warrant of arrest directing that the person so released be brought before him.
-
+>
 > (3) On the appearance of such person pursuant to the warrant, or on his voluntary surrender, the Magistrate shall direct the bond to be discharged either wholly or so far as relates to the applicants, and shall call upon such person to find other sufficient sureties, and, if he fails to do so, may commit him to jail.
 
 ## Research and navigation

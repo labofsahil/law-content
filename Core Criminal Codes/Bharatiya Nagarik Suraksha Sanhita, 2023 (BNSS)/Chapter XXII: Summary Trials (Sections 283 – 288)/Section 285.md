@@ -8,7 +8,6 @@ chapter: "Chapter XXII: Summary Trials (Sections 283 – 288)"
 section: 285
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [90]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,7 +30,7 @@ aliases:
 ## Statutory text — original enactment
 
 > 285. (1) In trials under this Chapter, the procedure specified in this Sanhita for the trial of summons-case shall be followed except as hereinafter mentioned.
-
+>
 > (2) No sentence of imprisonment for a term exceeding three months shall be passed in the case of any conviction under this Chapter.
 
 ## Research and navigation

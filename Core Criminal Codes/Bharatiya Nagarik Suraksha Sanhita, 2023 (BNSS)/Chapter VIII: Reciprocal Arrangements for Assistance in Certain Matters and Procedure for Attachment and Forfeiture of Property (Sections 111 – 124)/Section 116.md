@@ -8,7 +8,6 @@ chapter: "Chapter VIII: Reciprocal Arrangements for Assistance in Certain Matter
 section: 116
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [34]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,9 +30,9 @@ aliases:
 ## Statutory text — original enactment
 
 > 116. (1) The Court shall, under sub-section (1), or on receipt of a letter of request under sub-section (3) of section 115, direct any police officer not below the rank of Sub-Inspector of Police to take all steps necessary for tracing and identifying such property.
-
+>
 > (2) The steps referred to in sub-section (1) may include any inquiry, investigation or survey in respect of any person, place, property, assets, documents, books of account in any bank or public financial institutions or any other relevant matters.
-
+>
 > (3) Any inquiry, investigation or survey referred to in sub-section (2) shall be carried out by an officer mentioned in sub-section (1) in accordance with such directions issued by the said Court in this behalf.
 
 ## Research and navigation

@@ -8,7 +8,6 @@ chapter: "Chapter XVIII: The Charge (Sections 234 – 247)"
 section: 241
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [79]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,11 +30,11 @@ aliases:
 ## Statutory text — original enactment
 
 > 241. (1) For every distinct offence of which any person is accused there shall be a separate charge, and every such charge shall be tried separately:
-
+>
 > Provided that where the accused person, by an application in writing, so desires and the Magistrate is of opinion that such person is not likely to be prejudiced thereby, the Magistrate may try together all or any number of the charges framed against such person.
-
+>
 > (2) Nothing in sub-section (1) shall affect the operation of the provisions of sections 242, 243, 244 and 246.
-
+>
 > Illustration. A is accused of a theft on one occasion, and of causing grievous hurt on another occasion. A must be separately charged and separately tried for the theft and causing grievous hurt.
 
 ## Research and navigation

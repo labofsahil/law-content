@@ -8,7 +8,6 @@ chapter: "Chapter XXXIII: Transfer of Criminal Cases (Sections 446 – 452)"
 section: 451
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [137]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,9 +30,9 @@ aliases:
 ## Statutory text — original enactment
 
 > 451. Any District Magistrate or Sub-divisional Magistrate may—
-
+>
 > (a) make over, for disposal, any proceeding which has been started before him, to any Magistrate subordinate to him;
-
+>
 > (b) withdraw any case from, or recall any case which he has made over to, any Magistrate subordinate to him, and dispose of such proceeding himself or refer it for disposal to any other Magistrate.
 
 ## Research and navigation

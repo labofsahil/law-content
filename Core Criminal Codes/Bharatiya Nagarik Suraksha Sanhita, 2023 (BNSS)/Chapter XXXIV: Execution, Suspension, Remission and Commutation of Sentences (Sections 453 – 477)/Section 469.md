@@ -8,7 +8,6 @@ chapter: "Chapter XXXIV: Execution, Suspension, Remission and Commutation of Sen
 section: 469
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [141]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,7 +30,7 @@ aliases:
 ## Statutory text — original enactment
 
 > 469. (1) Nothing in section 466 or section 467 shall be held to excuse any person from any part of the punishment to which he is liable upon his former or subsequent conviction.
-
+>
 > (2) When an award of imprisonment in default of payment of a fine is annexed to a substantive sentence of imprisonment and the person undergoing the sentence is after its execution to undergo a further substantive sentence or further substantive sentences of imprisonment, effect shall not be given to the award of imprisonment in default of payment of the fine until the person has undergone the further sentence or sentences.
 
 ## Research and navigation

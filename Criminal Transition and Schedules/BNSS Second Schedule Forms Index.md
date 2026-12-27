@@ -2,7 +2,6 @@
 title: "BNSS Second Schedule Forms Index"
 domain: "transition"
 content_type: "schedule-guide"
-statute: "BNSS"
 schedule: "Second Schedule"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 reviewed_on: "2026-12-22"

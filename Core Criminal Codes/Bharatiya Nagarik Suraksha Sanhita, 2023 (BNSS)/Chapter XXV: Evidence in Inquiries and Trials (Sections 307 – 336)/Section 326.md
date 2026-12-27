@@ -8,7 +8,6 @@ chapter: "Chapter XXV: Evidence in Inquiries and Trials (Sections 307 – 336)"
 section: 326
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [98]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,7 +30,7 @@ aliases:
 ## Statutory text — original enactment
 
 > 326. (1) The deposition of a civil surgeon or other medical witness, taken and attested by a Magistrate in the presence of the accused, or taken on commission under this Chapter, may be given in evidence in any inquiry, trial or other proceeding under this Sanhita, although the deponent is not called as a witness.
-
+>
 > (2) The Court may, if it thinks fit, and shall, on the application of the prosecution or the accused, summon and examine any such deponent as to the subject-matter of his deposition.
 
 ## Research and navigation

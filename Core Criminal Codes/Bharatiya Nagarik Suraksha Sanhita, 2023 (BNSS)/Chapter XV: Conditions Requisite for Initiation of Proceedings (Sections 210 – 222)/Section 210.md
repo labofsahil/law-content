@@ -8,7 +8,6 @@ chapter: "Chapter XV: Conditions Requisite for Initiation of Proceedings (Sectio
 section: 210
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [67]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,13 +30,13 @@ aliases:
 ## Statutory text — original enactment
 
 > 210. (1) Subject to the provisions of this Chapter, any Magistrate of the first class, and any Magistrate of the second class specially empowered in this behalf under sub-section (2), may take cognizance of any offence—
-
+>
 > (a) upon receiving a complaint of facts, including any complaint filed by a person authorised under any special law, which constitutes such offence;
-
+>
 > (b) upon a police report (submitted in any mode including electronic mode) of such facts;
-
+>
 > (c) upon information received from any person other than a police officer, or upon his own knowledge, that such offence has been committed.
-
+>
 > (2) The Chief Judicial Magistrate may empower any Magistrate of the second class to take cognizance under sub-section (1) of such offences as are within his competence to inquire into or try.
 
 ## Practice notes

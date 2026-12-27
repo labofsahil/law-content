@@ -2,8 +2,7 @@
 title: "Civil, Commercial and General Laws — Overview"
 domain: "civil-commercial"
 content_type: "research-guide"
-act_number: "Multiple Central enactments"
-year: "1872–2023"
+year_range: "1872–2023"
 subject_area: "Interpretation, limitation, civil procedure, contracts, property, ADR, consumer, real estate, debt recovery, and IP"
 source_url: "https://www.indiacode.nic.in/"
 reviewed_on: "2026-12-22"
@@ -67,7 +66,7 @@ aliases:
 
 ## Related hubs
 
-- [[index|Indian Criminal and Constitutional Law]]
+- [[index|Indian Law Reference Portal]]
 - [[Central Special Acts/Total Overview|Central Special Acts — Overview]]
 - [[Core Criminal Codes/Total Overview|Core Criminal Codes — Overview]]
 - [[State and UT Laws/Deep Dives/State Stamp and Registration Variations|State Stamp and Registration Variations]]

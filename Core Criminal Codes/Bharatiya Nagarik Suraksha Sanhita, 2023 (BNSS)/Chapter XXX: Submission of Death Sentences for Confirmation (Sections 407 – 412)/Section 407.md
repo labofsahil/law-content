@@ -8,7 +8,6 @@ chapter: "Chapter XXX: Submission of Death Sentences for Confirmation (Sections 
 section: 407
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [127]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,7 +30,7 @@ aliases:
 ## Statutory text — original enactment
 
 > 407. (1) When the Court of Session passes a sentence of death, the proceedings shall forthwith be submitted to the High Court, and the sentence shall not be executed unless it is confirmed by the High Court.
-
+>
 > (2) The Court passing the sentence shall commit the convicted person to jail custody under a warrant.
 
 ## Research and navigation

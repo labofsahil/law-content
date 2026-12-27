@@ -8,7 +8,6 @@ chapter: "Chapter XXXIX: Miscellaneous (Sections 520 – 531)"
 section: 523
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [155, 156]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,15 +30,15 @@ aliases:
 ## Statutory text — original enactment
 
 > 523. (1) Every High Court may, with the previous approval of the State Government, make rules—
-
+>
 > (a) as to the persons who may be permitted to act as petition-writers in the Criminal Courts subordinate to it;
-
+>
 > (b) regulating the issue of licences to such persons, the conduct of business by them, and the scale of fees to be charged by them;
-
+>
 > (c) providing a penalty for a contravention of any of the rules so made and determining the authority by which such contravention may be investigated and the penalties imposed;
-
+>
 > (d) any other matter which is required to be, or may be, provided by rules made by the State Government.
-
+>
 > (2) All rules made under this section shall be published in the Official Gazette.
 
 ## Research and navigation

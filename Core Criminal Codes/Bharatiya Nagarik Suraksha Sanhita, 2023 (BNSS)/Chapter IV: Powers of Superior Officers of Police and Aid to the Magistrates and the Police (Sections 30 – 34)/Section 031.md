@@ -8,7 +8,6 @@ chapter: "Chapter IV: Powers of Superior Officers of Police and Aid to the Magis
 section: 31
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [11]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,11 +30,11 @@ aliases:
 ## Statutory text — original enactment
 
 > 31. Every person is bound to assist a Magistrate or police officer reasonably demanding his aid—
-
+>
 > (a) in the taking or preventing the escape of any other person whom such Magistrate or police officer is authorised to arrest; or
-
+>
 > (b) in the prevention or suppression of a breach of the peace; or
-
+>
 > (c) in the prevention of any injury attempted to be committed to any public property.
 
 ## Research and navigation

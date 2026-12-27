@@ -8,7 +8,6 @@ chapter: "Chapter IX: Security for Keeping the Peace and for Good Behaviour (Sec
 section: 133
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [38]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -30,7 +29,7 @@ aliases:
 
 ## Statutory text — original enactment
 
-> 133.  Every summons or warrant issued under section 132 shall be accompanied by a copy of the order made under section 130, and such copy shall be delivered by the officer serving or executing such summons or warrant to the person served with, or arrested under, the same.
+> 133. Every summons or warrant issued under section 132 shall be accompanied by a copy of the order made under section 130, and such copy shall be delivered by the officer serving or executing such summons or warrant to the person served with, or arrested under, the same.
 
 ## Research and navigation
 

@@ -8,7 +8,6 @@ chapter: "Chapter XXVI: General Provisions as to Inquiries and Trials (Sections 
 section: 352
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [106]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,11 +30,11 @@ aliases:
 ## Statutory text — original enactment
 
 > 352. (1) Any party to a proceeding may, as soon as may be, after the close of his evidence, address concise oral arguments, and may, before he concludes the oral arguments, if any, submit a memorandum to the Court setting forth concisely and under distinct headings, the arguments in support of his case and every such memorandum shall form part of the record.
-
+>
 > (2) A copy of every such memorandum shall be simultaneously furnished to the opposite party.
-
+>
 > (3) No adjournment of the proceedings shall be granted for the purpose of filing the written arguments unless the Court, for reasons to be recorded in writing, considers it necessary to grant such adjournment.
-
+>
 > (4) The Court may, if it is of opinion that the oral arguments are not concise or relevant, regulate such arguments.
 
 ## Research and navigation

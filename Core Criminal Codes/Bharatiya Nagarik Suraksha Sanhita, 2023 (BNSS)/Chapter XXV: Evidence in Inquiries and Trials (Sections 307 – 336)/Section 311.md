@@ -8,7 +8,6 @@ chapter: "Chapter XXV: Evidence in Inquiries and Trials (Sections 307 – 336)"
 section: 311
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [95]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,9 +30,9 @@ aliases:
 ## Statutory text — original enactment
 
 > 311. (1) In all trials before a Court of Session, the evidence of each witness shall, as his examination proceeds, be taken down in writing either by the presiding Judge himself or by his dictation in open Court, or under his direction and superintendence, by an officer of the Court appointed by him in this behalf.
-
+>
 > (2) Such evidence shall ordinarily be taken down in the form of a narrative, but the presiding Judge may, in his discretion, take down, or cause to be taken down, any part of such evidence in the form of question and answer.
-
+>
 > (3) The evidence so taken down shall be signed by the presiding Judge and shall form part of the record.
 
 ## Research and navigation

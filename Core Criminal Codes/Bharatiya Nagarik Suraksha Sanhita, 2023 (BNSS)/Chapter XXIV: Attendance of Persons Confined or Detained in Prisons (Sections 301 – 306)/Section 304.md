@@ -8,7 +8,6 @@ chapter: "Chapter XXIV: Attendance of Persons Confined or Detained in Prisons (S
 section: 304
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [94]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,15 +30,15 @@ aliases:
 ## Statutory text — original enactment
 
 > 304. Where the person in respect of whom an order is made under section 302—
-
+>
 > (a) is by reason of sickness or infirmity unfit to be removed from the prison; or
-
+>
 > (b) is under committal for trial or under remand pending trial or pending a preliminary investigation; or
-
+>
 > (c) is in custody for a period which would expire before the expiration of the time required for complying with the order and for taking him back to the prison in which he is confined or detained; or
-
+>
 > (d) is a person to whom an order made by the State Government or the Central Government under section 303 applies, the officer in charge of the prison shall abstain from carrying out the Court's order and shall send to the Court a statement of reasons for so abstaining:
-
+>
 > Provided that where the attendance of such person is required for giving evidence at a place not more than twenty-five kilometres distance from the prison, the officer in charge of the prison shall not so abstain for the reason mentioned in clause (b).
 
 ## Research and navigation

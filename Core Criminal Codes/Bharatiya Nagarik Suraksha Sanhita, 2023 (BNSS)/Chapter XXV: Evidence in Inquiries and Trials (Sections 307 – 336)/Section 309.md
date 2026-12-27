@@ -8,7 +8,6 @@ chapter: "Chapter XXV: Evidence in Inquiries and Trials (Sections 307 – 336)"
 section: 309
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [94, 95]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,9 +30,9 @@ aliases:
 ## Statutory text — original enactment
 
 > 309. (1) In all summons-cases tried before a Magistrate, in all inquiries under sections 164 to 167 (both inclusive), and in all proceedings under section 491 otherwise than in the course of a trial, the Magistrate shall, as the examination of each witness proceeds, make a memorandum of the substance of the evidence in the language of the Court:
-
+>
 > Provided that if the Magistrate is unable to make such memorandum himself, he shall, after recording the reason of his inability, cause such memorandum to be made in writing or from his dictation in open Court.
-
+>
 > (2) Such memorandum shall be signed by the Magistrate and shall form part of the record.
 
 ## Research and navigation

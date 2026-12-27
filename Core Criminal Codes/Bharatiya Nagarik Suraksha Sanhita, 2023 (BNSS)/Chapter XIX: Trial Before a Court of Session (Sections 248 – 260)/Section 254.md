@@ -8,7 +8,6 @@ chapter: "Chapter XIX: Trial Before a Court of Session (Sections 248 – 260)"
 section: 254
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [83]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,11 +30,11 @@ aliases:
 ## Statutory text — original enactment
 
 > 254. (1) On the date so fixed, the Judge shall proceed to take all such evidence as may be produced in support of the prosecution:
-
+>
 > Provided that evidence of a witness under this sub-section may be recorded by audio-video electronic means.
-
+>
 > (2) The deposition of evidence of any public servant may be taken through audio-video electronic means.
-
+>
 > (3) The Judge may, in his discretion, permit the cross-examination of any witness to be deferred until any other witness or witnesses have been examined or recall any witness for further cross-examination.
 
 ## Research and navigation

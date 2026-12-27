@@ -8,7 +8,6 @@ chapter: "Chapter XXXV: Provisions as to Bail and Bonds (Sections 478 – 496)"
 section: 484
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [147]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,7 +30,7 @@ aliases:
 ## Statutory text — original enactment
 
 > 484. (1) The amount of every bond executed under this Chapter shall be fixed with due regard to the circumstances of the case and shall not be excessive.
-
+>
 > (2) The High Court or the Court of Session may direct that the bail required by a police officer or Magistrate be reduced.
 
 ## Research and navigation

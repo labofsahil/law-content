@@ -8,7 +8,6 @@ chapter: "Chapter XXXI: Appeals (Sections 413 – 435)"
 section: 435
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [133]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,11 +30,11 @@ aliases:
 ## Statutory text — original enactment
 
 > 435. (1) Every appeal under section 418 or section 419 shall finally abate on the death of the accused.
-
+>
 > (2) Every other appeal under this Chapter (except an appeal from a sentence of fine) shall finally abate on the death of the appellant:
-
+>
 > Provided that where the appeal is against a conviction and sentence of death or of imprisonment, and the appellant dies during the pendency of the appeal, any of his near relatives may, within thirty days of the death of the appellant, apply to the Appellate Court for leave to continue the appeal; and if leave is granted, the appeal shall not abate.
-
+>
 > Explanation.—In this section, "near relative" means a parent, spouse, lineal descendant, brother or sister.
 
 ## Research and navigation

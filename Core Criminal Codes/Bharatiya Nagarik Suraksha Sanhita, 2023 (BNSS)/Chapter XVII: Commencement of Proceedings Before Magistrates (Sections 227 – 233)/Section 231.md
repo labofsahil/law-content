@@ -8,7 +8,6 @@ chapter: "Chapter XVII: Commencement of Proceedings Before Magistrates (Sections
 section: 231
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [75]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,15 +30,15 @@ aliases:
 ## Statutory text — original enactment
 
 > 231. Where, in a case instituted otherwise than on a police report, it appears to the Magistrate issuing process under section 227 that the offence is triable exclusively by the Court of Session, the Magistrate shall forthwith furnish to the accused, free of cost, a copy of each of the following:—
-
+>
 > (i) the statements recorded under section 223 or section 225, of all persons examined by the Magistrate;
-
+>
 > (ii) the statements and confessions, if any, recorded under section 180 or section 183;
-
+>
 > (iii) any documents produced before the Magistrate on which the prosecution proposes to rely:
-
+>
 > Provided that if the Magistrate is satisfied that any such document is voluminous, he shall, instead of furnishing the accused with a copy thereof, direct that he will only be allowed to inspect it either personally or through an advocate in Court:
-
+>
 > Provided further that supply of documents in electronic form shall be considered as duly furnished.
 
 ## Research and navigation

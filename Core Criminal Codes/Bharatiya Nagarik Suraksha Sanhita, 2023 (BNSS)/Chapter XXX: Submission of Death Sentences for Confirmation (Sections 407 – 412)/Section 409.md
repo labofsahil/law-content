@@ -8,7 +8,6 @@ chapter: "Chapter XXX: Submission of Death Sentences for Confirmation (Sections 
 section: 409
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [127]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,13 +30,13 @@ aliases:
 ## Statutory text — original enactment
 
 > 409. In any case submitted under section 407, the High Court—
-
+>
 > (a) may confirm the sentence, or pass any other sentence warranted by law; or
-
+>
 > (b) may annul the conviction, and convict the accused of any offence of which the Court of Session might have convicted him, or order a new trial on the same or an amended charge; or
-
+>
 > (c) may acquit the accused person:
-
+>
 > Provided that no order of confirmation shall be made under this section until the period allowed for preferring an appeal has expired, or, if an appeal is presented within such period, until such appeal is disposed of.
 
 ## Research and navigation

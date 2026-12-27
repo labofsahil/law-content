@@ -2,7 +2,6 @@
 title: "BNS–IPC Concordance Framework"
 domain: "transition"
 content_type: "research-guide"
-statute: "BNS"
 source_url: "https://www.indiacode.nic.in/bitstream/123456789/20062/1/a202345.pdf"
 reviewed_on: "2026-12-22"
 tags:

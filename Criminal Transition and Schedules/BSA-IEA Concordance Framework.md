@@ -2,7 +2,6 @@
 title: "BSA–IEA Concordance Framework"
 domain: "transition"
 content_type: "research-guide"
-statute: "BSA"
 source_url: "https://meglaw.gov.in/acts/The_Bharatiya_Sakshya_Adhiniyam_No_47_of_2023.pdf"
 reviewed_on: "2026-12-22"
 tags:

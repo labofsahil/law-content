@@ -8,7 +8,6 @@ chapter: "Chapter XXXI: Appeals (Sections 413 – 435)"
 section: 434
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [133]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,11 +30,11 @@ aliases:
 ## Statutory text — original enactment
 
 > 434. Judgments and orders passed by an Appellate Court upon an appeal shall be final, except in the cases provided for in section 418, section 419, sub-section (4) of section 425 or Chapter XXXII:
-
+>
 > Provided that notwithstanding the final disposal of an appeal against conviction in any case, the Appellate Court may hear and dispose of, on the merits,—
-
+>
 > (a) an appeal against acquittal under section 419, arising out of the same case; or
-
+>
 > (b) an appeal for the enhancement of sentence under section 418, arising out of the same case.
 
 ## Research and navigation

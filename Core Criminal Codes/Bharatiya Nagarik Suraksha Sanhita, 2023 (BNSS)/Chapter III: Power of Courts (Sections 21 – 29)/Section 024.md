@@ -8,7 +8,6 @@ chapter: "Chapter III: Power of Courts (Sections 21 – 29)"
 section: 24
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [10]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,13 +30,13 @@ aliases:
 ## Statutory text — original enactment
 
 > 24. (1) The Court of a Magistrate may award such term of imprisonment in default of payment of fine as is authorised by law:
-
+>
 > Provided that the term—
-
+>
 > (a) is not in excess of the powers of the Magistrate under section 23;
-
+>
 > (b) shall not, where imprisonment has been awarded as part of the substantive sentence, exceed one-fourth of the term of imprisonment which the Magistrate is competent to inflict as punishment for the offence otherwise than as imprisonment in default of payment of the fine.
-
+>
 > (2) The imprisonment awarded under this section may be in addition to a substantive sentence of imprisonment for the maximum term awardable by the Magistrate under section 23.
 
 ## Research and navigation

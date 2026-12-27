@@ -8,7 +8,6 @@ chapter: "Chapter XXXI: Appeals (Sections 413 – 435)"
 section: 414
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [128]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,11 +30,11 @@ aliases:
 ## Statutory text — original enactment
 
 > 414. Any person,—
-
+>
 > (i) who has been ordered under section 136 to give security for keeping the peace or for good behaviour; or
-
+>
 > (ii) who is aggrieved by any order refusing to accept or rejecting a surety under section 140, may appeal against such order to the Court of Session:
-
+>
 > Provided that nothing in this section shall apply to persons the proceedings against whom are laid before a Sessions Judge in accordance with the provisions of sub-section (2) or sub-section (4) of section 141.
 
 ## Research and navigation

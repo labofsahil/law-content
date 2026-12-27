@@ -8,7 +8,6 @@ chapter: "Chapter XXXV: Provisions as to Bail and Bonds (Sections 478 – 496)"
 section: 495
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [149]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,9 +30,9 @@ aliases:
 ## Statutory text — original enactment
 
 > 495. All orders passed under section 491 shall be appealable,—
-
+>
 > (i) in the case of an order made by a Magistrate, to the Sessions Judge;
-
+>
 > (ii) in the case of an order made by a Court of Session, to the Court to which an appeal lies from an order made by such Court.
 
 ## Research and navigation

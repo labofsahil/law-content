@@ -8,7 +8,6 @@ chapter: "Chapter XXVI: General Provisions as to Inquiries and Trials (Sections 
 section: 363
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [113]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,7 +30,7 @@ aliases:
 ## Statutory text — original enactment
 
 > 363. (1) Where a person, having been convicted of an offence punishable under Chapter X or Chapter XVII of the Bharatiya Nyaya Sanhita, 2023, with imprisonment for a term of three years or upwards, is again accused of any offence punishable under either of those Chapters with imprisonment for a term of three years or upwards, and the Magistrate before whom the case is pending is satisfied that there is ground for presuming that such person has committed the offence, he shall be sent for trial to the Chief Judicial Magistrate or committed to the Court of Session, unless the Magistrate is competent to try the case and is of opinion that he can himself pass an adequate sentence if the accused is convicted.
-
+>
 > (2) When any person is sent for trial to the Chief Judicial Magistrate or committed to the Court of Session under sub-section (1), any other person accused jointly with him in the same inquiry or trial shall be similarly sent or committed, unless the Magistrate discharges such other person under section 262 or section 268, as the case may be.
 
 ## Research and navigation

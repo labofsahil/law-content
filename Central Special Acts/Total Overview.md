@@ -2,8 +2,7 @@
 title: "Central Special Acts — Overview"
 domain: "special-act"
 content_type: "research-guide"
-act_number: "Multiple Central enactments"
-year: "1881–2023"
+year_range: "1881–2023"
 subject_area: "Special criminal, regulatory, protective, and accountability statutes"
 source_url: "https://www.indiacode.nic.in/"
 reviewed_on: "2026-12-22"
@@ -80,7 +79,7 @@ Key transition note: after **1 July 2024**, legacy references to IPC, CrPC, and 
 
 ## Related hubs
 
-- [[index|Indian Criminal and Constitutional Law]]
+- [[index|Indian Law Reference Portal]]
 - [[Core Criminal Codes/Total Overview|Core Criminal Codes — Overview]]
 - [[Civil, Commercial and General Laws/Total Overview|Civil, Commercial and General Laws — Overview]]
 - [[Courts and Practice Desks/Limitation and Statutory Timelines Desk|Limitation and Statutory Timelines Desk]]

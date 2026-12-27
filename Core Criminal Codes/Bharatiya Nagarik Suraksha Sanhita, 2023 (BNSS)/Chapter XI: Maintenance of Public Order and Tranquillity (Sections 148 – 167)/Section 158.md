@@ -8,7 +8,6 @@ chapter: "Chapter XI: Maintenance of Public Order and Tranquillity (Sections 148
 section: 158
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [48]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,9 +30,9 @@ aliases:
 ## Statutory text — original enactment
 
 > 158. The Magistrate may, for the purposes of an inquiry under section 156 or section 157—
-
+>
 > (a) direct a local investigation to be made by such person as he thinks fit; or
-
+>
 > (b) summon and examine an expert.
 
 ## Research and navigation

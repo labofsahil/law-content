@@ -8,7 +8,6 @@ chapter: "Chapter XXIII: Plea Bargaining (Sections 289 – 300)"
 section: 298
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [92, 93]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,7 +30,7 @@ aliases:
 ## Statutory text — original enactment
 
 > 298. The provisions of this Chapter shall have effect notwithstanding anything inconsistent therewith contained in any other provisions of this Sanhita and nothing in such other provisions shall be construed to constrain the meaning of any provision of this Chapter.
-
+>
 > Explanation.—For the purposes of this Chapter, the expression "Public Prosecutor" has the meaning assigned to it under clause (v) of section 2 and includes an Assistant Public Prosecutor appointed under section 19.
 
 ## Research and navigation

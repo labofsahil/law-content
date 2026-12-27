@@ -5,7 +5,7 @@ content_type: "jurisdiction-dossier"
 jurisdiction_type: "union-territory"
 jurisdiction_code: "AN"
 capital: "Sri Vijaya Puram (formerly Port Blair)"
-high_court: "Calcutta High Court (Circuit Bench at Port Blair)"
+high_court: "Calcutta High Court"
 source_url: "https://www.indiacode.nic.in/"
 reviewed_on: "2026-12-22"
 tags:

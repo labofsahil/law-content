@@ -8,7 +8,6 @@ chapter: "Chapter XXV: Evidence in Inquiries and Trials (Sections 307 – 336)"
 section: 334
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [100]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,9 +30,9 @@ aliases:
 ## Statutory text — original enactment
 
 > 334. In any inquiry, trial or other proceeding under this Sanhita, a previous conviction or acquittal may be proved, in addition to any other mode provided by any law for the time being in force,—
-
+>
 > (a) by an extract certified under the hand of the officer having the custody of the records of the Court in which such conviction or acquittal was held, to be a copy of the sentence or order; or
-
+>
 > (b) in case of a conviction, either by a certificate signed by the officer in charge of the jail in which the punishment or any part thereof was undergone, or by production of the warrant of commitment under which the punishment was suffered, together with, in each of such cases, evidence as to the identity of the accused person with the person so convicted or acquitted.
 
 ## Research and navigation

@@ -2,7 +2,6 @@
 title: "BNSS–CrPC Concordance Framework"
 domain: "transition"
 content_type: "research-guide"
-statute: "BNSS"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 reviewed_on: "2026-12-22"
 tags:

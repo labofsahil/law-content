@@ -27,7 +27,7 @@ aliases:
 
 ## Source transcription
 
-> 192.Whoever malignantly, or wantonly by doing anything which is illegal, gives
+> 192. Whoever malignantly, or wantonly by doing anything which is illegal, gives
 > provocation to any person intending or knowing it to be likely that such provocation will
 > cause the offence of rioting to be committed, shall, if the offence of rioting be committed in
 > consequence of such provocation, be punished with imprisonment of either description for

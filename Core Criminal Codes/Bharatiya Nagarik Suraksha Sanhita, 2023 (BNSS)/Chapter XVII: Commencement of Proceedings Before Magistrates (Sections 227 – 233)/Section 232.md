@@ -8,7 +8,6 @@ chapter: "Chapter XVII: Commencement of Proceedings Before Magistrates (Sections
 section: 232
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [75, 76]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,17 +30,17 @@ aliases:
 ## Statutory text — original enactment
 
 > 232. When in a case instituted on a police report or otherwise, the accused appears or is brought before the Magistrate and it appears to the Magistrate that the offence is triable exclusively by the Court of Session, he shall—
-
+>
 > (a) commit, after complying with the provisions of section 230 or section 231 the case to the Court of Session, and subject to the provisions of this Sanhita relating to bail, remand the accused to custody until such commitment has been made;
-
+>
 > (b) subject to the provisions of this Sanhita relating to bail, remand the accused to custody during, and until the conclusion of, the trial;
-
+>
 > (c) send to that Court the record of the case and the documents and articles, if any, which are to be produced in evidence;
-
+>
 > (d) notify the Public Prosecutor of the commitment of the case to the Court of Session:
-
+>
 > Provided that the proceedings under this section shall be completed within a period of ninety days from the date of taking cognizance, and such period may be extended by the Magistrate for a period not exceeding one hundred and eighty days for the reasons to be recorded in writing:
-
+>
 > Provided further that any application filed before the Magistrate by the accused or the victim or any person authorised by such person in a case triable by Court of Session, shall be forwarded to the Court of Session with the committal of the case.
 
 ## Research and navigation

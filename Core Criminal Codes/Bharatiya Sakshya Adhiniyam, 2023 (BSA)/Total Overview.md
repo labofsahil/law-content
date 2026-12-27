@@ -69,14 +69,14 @@ See [[Research Guide]] and [[Commencement and Transitional Law]] for the collect
 
 ### Part I — Preliminary
 
-**Chapter I — Preliminary**
+#### Chapter I — Preliminary
 
 - [[Core Criminal Codes/Bharatiya Sakshya Adhiniyam, 2023 (BSA)/Chapter I: Preliminary (Sections 1 – 2)/Section 001|1. Short title, application and commencement]]
 - [[Core Criminal Codes/Bharatiya Sakshya Adhiniyam, 2023 (BSA)/Chapter I: Preliminary (Sections 1 – 2)/Section 002|2. Definitions]]
 
 ### Part II — Relevancy of facts
 
-**Chapter II — Relevancy of facts**
+#### Chapter II — Relevancy of facts
 
 - [[Core Criminal Codes/Bharatiya Sakshya Adhiniyam, 2023 (BSA)/Chapter II: Relevancy of Facts (Sections 3 – 50)/Section 003|3. Evidence may be given of facts in issue and relevant facts]]
 - [[Core Criminal Codes/Bharatiya Sakshya Adhiniyam, 2023 (BSA)/Chapter II: Relevancy of Facts (Sections 3 – 50)/Section 004|4. Relevancy of facts forming part of same transaction]]
@@ -129,18 +129,18 @@ See [[Research Guide]] and [[Commencement and Transitional Law]] for the collect
 
 ### Part III — On proof
 
-**Chapter III — Facts which need not be proved**
+#### Chapter III — Facts which need not be proved
 
 - [[Core Criminal Codes/Bharatiya Sakshya Adhiniyam, 2023 (BSA)/Chapter III: Facts Which Need Not Be Proved (Sections 51 – 53)/Section 051|51. Fact judicially noticeable need not be proved]]
 - [[Core Criminal Codes/Bharatiya Sakshya Adhiniyam, 2023 (BSA)/Chapter III: Facts Which Need Not Be Proved (Sections 51 – 53)/Section 052|52. Facts of which Court shall take judicial notice]]
 - [[Core Criminal Codes/Bharatiya Sakshya Adhiniyam, 2023 (BSA)/Chapter III: Facts Which Need Not Be Proved (Sections 51 – 53)/Section 053|53. Facts admitted need not be proved]]
 
-**Chapter IV — Oral evidence**
+#### Chapter IV — Oral evidence
 
 - [[Core Criminal Codes/Bharatiya Sakshya Adhiniyam, 2023 (BSA)/Chapter IV: Of Oral Evidence (Sections 54 – 55)/Section 054|54. Proof of facts by oral evidence]]
 - [[Core Criminal Codes/Bharatiya Sakshya Adhiniyam, 2023 (BSA)/Chapter IV: Of Oral Evidence (Sections 54 – 55)/Section 055|55. Oral evidence to be direct]]
 
-**Chapter V — Documentary evidence**
+#### Chapter V — Documentary evidence
 
 - [[Core Criminal Codes/Bharatiya Sakshya Adhiniyam, 2023 (BSA)/Chapter V: Of Documentary Evidence (Sections 56 – 93)/Section 056|56. Proof of contents of documents]]
 - [[Core Criminal Codes/Bharatiya Sakshya Adhiniyam, 2023 (BSA)/Chapter V: Of Documentary Evidence (Sections 56 – 93)/Section 057|57. Primary evidence]]
@@ -181,7 +181,7 @@ See [[Research Guide]] and [[Commencement and Transitional Law]] for the collect
 - [[Core Criminal Codes/Bharatiya Sakshya Adhiniyam, 2023 (BSA)/Chapter V: Of Documentary Evidence (Sections 56 – 93)/Section 092|92. Presumption as to documents thirty years old]]
 - [[Core Criminal Codes/Bharatiya Sakshya Adhiniyam, 2023 (BSA)/Chapter V: Of Documentary Evidence (Sections 56 – 93)/Section 093|93. Presumption as to electronic records five years old]]
 
-**Chapter VI — Exclusion of oral evidence by documentary evidence**
+#### Chapter VI — Exclusion of oral evidence by documentary evidence
 
 - [[Core Criminal Codes/Bharatiya Sakshya Adhiniyam, 2023 (BSA)/Chapter VI: Of the Exclusion of Oral Evidence by Documentary Evidence (Sections 94 – 103)/Section 094|94. Evidence of terms of contracts, grants and other dispositions of property reduced to form of document]]
 - [[Core Criminal Codes/Bharatiya Sakshya Adhiniyam, 2023 (BSA)/Chapter VI: Of the Exclusion of Oral Evidence by Documentary Evidence (Sections 94 – 103)/Section 095|95. Exclusion of evidence of oral agreement]]
@@ -196,7 +196,7 @@ See [[Research Guide]] and [[Commencement and Transitional Law]] for the collect
 
 ### Part IV — Production and effect of evidence
 
-**Chapter VII — Burden of proof**
+#### Chapter VII — Burden of proof
 
 - [[Core Criminal Codes/Bharatiya Sakshya Adhiniyam, 2023 (BSA)/Chapter VII: Of the Burden of Proof (Sections 104 – 120)/Section 104|104. Burden of proof]]
 - [[Core Criminal Codes/Bharatiya Sakshya Adhiniyam, 2023 (BSA)/Chapter VII: Of the Burden of Proof (Sections 104 – 120)/Section 105|105. On whom burden of proof lies]]
@@ -216,13 +216,13 @@ See [[Research Guide]] and [[Commencement and Transitional Law]] for the collect
 - [[Core Criminal Codes/Bharatiya Sakshya Adhiniyam, 2023 (BSA)/Chapter VII: Of the Burden of Proof (Sections 104 – 120)/Section 119|119. Court may presume existence of certain facts]]
 - [[Core Criminal Codes/Bharatiya Sakshya Adhiniyam, 2023 (BSA)/Chapter VII: Of the Burden of Proof (Sections 104 – 120)/Section 120|120. Presumption as to absence of consent in certain prosecution for rape]]
 
-**Chapter VIII — Estoppel**
+#### Chapter VIII — Estoppel
 
 - [[Core Criminal Codes/Bharatiya Sakshya Adhiniyam, 2023 (BSA)/Chapter VIII: Estoppel (Sections 121 – 123)/Section 121|121. Estoppel]]
 - [[Core Criminal Codes/Bharatiya Sakshya Adhiniyam, 2023 (BSA)/Chapter VIII: Estoppel (Sections 121 – 123)/Section 122|122. Estoppel of tenant and of licensee of person in possession]]
 - [[Core Criminal Codes/Bharatiya Sakshya Adhiniyam, 2023 (BSA)/Chapter VIII: Estoppel (Sections 121 – 123)/Section 123|123. Estoppel of acceptor of bill of exchange, bailee or licensee]]
 
-**Chapter IX — Witnesses**
+#### Chapter IX — Witnesses
 
 - [[Core Criminal Codes/Bharatiya Sakshya Adhiniyam, 2023 (BSA)/Chapter IX: Of Witnesses (Sections 124 – 139)/Section 124|124. Who may testify]]
 - [[Core Criminal Codes/Bharatiya Sakshya Adhiniyam, 2023 (BSA)/Chapter IX: Of Witnesses (Sections 124 – 139)/Section 125|125. Witness unable to communicate verbally]]
@@ -241,7 +241,7 @@ See [[Research Guide]] and [[Commencement and Transitional Law]] for the collect
 - [[Core Criminal Codes/Bharatiya Sakshya Adhiniyam, 2023 (BSA)/Chapter IX: Of Witnesses (Sections 124 – 139)/Section 138|138. Accomplice]]
 - [[Core Criminal Codes/Bharatiya Sakshya Adhiniyam, 2023 (BSA)/Chapter IX: Of Witnesses (Sections 124 – 139)/Section 139|139. Number of witnesses]]
 
-**Chapter X — Examination of witnesses**
+#### Chapter X — Examination of witnesses
 
 - [[Core Criminal Codes/Bharatiya Sakshya Adhiniyam, 2023 (BSA)/Chapter X: Of Examination of Witnesses (Sections 140 – 168)/Section 140|140. Order of production and examination of witnesses]]
 - [[Core Criminal Codes/Bharatiya Sakshya Adhiniyam, 2023 (BSA)/Chapter X: Of Examination of Witnesses (Sections 140 – 168)/Section 141|141. Judge to decide as to admissibility of evidence]]
@@ -273,11 +273,11 @@ See [[Research Guide]] and [[Commencement and Transitional Law]] for the collect
 - [[Core Criminal Codes/Bharatiya Sakshya Adhiniyam, 2023 (BSA)/Chapter X: Of Examination of Witnesses (Sections 140 – 168)/Section 167|167. Using, as evidence, of document production of which was refused on notice]]
 - [[Core Criminal Codes/Bharatiya Sakshya Adhiniyam, 2023 (BSA)/Chapter X: Of Examination of Witnesses (Sections 140 – 168)/Section 168|168. Judge's power to put questions or order production]]
 
-**Chapter XI — Improper admission and rejection of evidence**
+#### Chapter XI — Improper admission and rejection of evidence
 
 - [[Core Criminal Codes/Bharatiya Sakshya Adhiniyam, 2023 (BSA)/Chapter XI: Of Improper Admission and Rejection of Evidence (Section 169)/Section 169|169. No new trial for improper admission or rejection of evidence]]
 
-**Chapter XII — Repeal and savings**
+#### Chapter XII — Repeal and savings
 
 - [[Core Criminal Codes/Bharatiya Sakshya Adhiniyam, 2023 (BSA)/Chapter XII: Repeal and Savings (Section 170)/Section 170|170. Repeal and savings]]
 

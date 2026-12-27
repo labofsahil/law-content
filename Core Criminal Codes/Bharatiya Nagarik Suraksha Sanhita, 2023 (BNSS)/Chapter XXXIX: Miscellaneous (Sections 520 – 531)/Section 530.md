@@ -8,7 +8,6 @@ chapter: "Chapter XXXIX: Miscellaneous (Sections 520 – 531)"
 section: 530
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [156]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,13 +30,13 @@ aliases:
 ## Statutory text — original enactment
 
 > 530. All trials, inquires and proceedings under this Sanhita, including—
-
+>
 > (i) issuance, service and execution of summons and warrant;
-
+>
 > (ii) examination of complainant and witnesses;
-
+>
 > (iii) recording of evidence in inquiries and trials; and
-
+>
 > (iv) all appellate proceedings or any other proceeding, may be held in electronic mode, by use of electronic communication or use of audio-video electronic means.
 
 ## Practice notes

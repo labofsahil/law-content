@@ -8,7 +8,6 @@ chapter: "Chapter IX: Security for Keeping the Peace and for Good Behaviour (Sec
 section: 136
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [39]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,13 +30,13 @@ aliases:
 ## Statutory text — original enactment
 
 > 136. If, upon such inquiry, it is proved that it is necessary for keeping the peace or maintaining good behaviour, as the case may be, that the person in respect of whom the inquiry is made should execute a bond or bail bond, the Magistrate shall make an order accordingly:
-
+>
 > Provided that—
-
+>
 > (a) no person shall be ordered to give security of a nature different from, or of an amount larger than, or for a period longer than, that specified in the order made under section 130;
-
+>
 > (b) the amount of every bond or bail bond shall be fixed with due regard to the circumstances of the case and shall not be excessive;
-
+>
 > (c) when the person in respect of whom the inquiry is made is a child, the bond shall be executed only by his sureties.
 
 ## Research and navigation

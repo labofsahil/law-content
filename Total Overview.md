@@ -8,7 +8,7 @@ tags:
   - "indian-law"
   - "overview"
 aliases:
-  - "Total Overview"
+  - "Collection Overview"
 ---
 
 # Law Collection — Overview Directory

@@ -8,7 +8,6 @@ chapter: "Chapter XI: Maintenance of Public Order and Tranquillity (Sections 148
 section: 153
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [47]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,7 +30,7 @@ aliases:
 ## Statutory text — original enactment
 
 > 153. (1) The order shall, if practicable, be served on the person against whom it is made, in the manner herein provided for service of summons.
-
+>
 > (2) If such order cannot be so served, it shall be notified by proclamation published in such manner as the State Government may, by rules, direct, and a copy thereof shall be stuck up at such place or places as may be fittest for conveying the information to such person.
 
 ## Research and navigation

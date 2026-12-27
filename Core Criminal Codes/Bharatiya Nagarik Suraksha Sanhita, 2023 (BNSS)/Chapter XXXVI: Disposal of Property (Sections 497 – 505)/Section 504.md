@@ -8,7 +8,6 @@ chapter: "Chapter XXXVI: Disposal of Property (Sections 497 – 505)"
 section: 504
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [151]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,7 +30,7 @@ aliases:
 ## Statutory text — original enactment
 
 > 504. (1) If no person within such period establishes his claim to such property, and if the person in whose possession such property was found is unable to show that it was legally acquired by him, the Magistrate may by order direct that such property shall be at the disposal of the State Government and may be sold by that Government and the proceeds of such sale shall be dealt with in such manner as the State Government may, by rules, provide.
-
+>
 > (2) An appeal shall lie against any such order to the Court to which appeals ordinarily lie from convictions by the Magistrate.
 
 ## Research and navigation

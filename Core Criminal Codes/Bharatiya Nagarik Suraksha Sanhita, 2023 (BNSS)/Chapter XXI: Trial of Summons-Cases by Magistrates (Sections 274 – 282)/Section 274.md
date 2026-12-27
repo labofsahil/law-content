@@ -8,7 +8,6 @@ chapter: "Chapter XXI: Trial of Summons-Cases by Magistrates (Sections 274 – 2
 section: 274
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [87, 88]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,7 +30,7 @@ aliases:
 ## Statutory text — original enactment
 
 > 274. When in a summons-case the accused appears or is brought before the Magistrate, the particulars of the offence of which he is accused shall be stated to him, and he shall be asked whether he pleads guilty or has any defence to make, but it shall not be necessary to frame a formal charge:
-
+>
 > Provided that if the Magistrate considers the accusation as groundless, he shall, after recording reasons in writing, release the accused and such release shall have the effect of discharge.
 
 ## Practice notes

@@ -8,7 +8,6 @@ chapter: "Chapter XIV: Jurisdiction of the Criminal Courts in Inquiries and Tria
 section: 204
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [66]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,9 +30,9 @@ aliases:
 ## Statutory text — original enactment
 
 > 204. Where—
-
+>
 > (a) the offences committed by any person are such that he may be charged with, and tried at one trial for, each such offence by virtue of the provisions of section 242, section 243 or section 244; or
-
+>
 > (b) the offence or offences committed by several persons are such that they may be charged with and tried together by virtue of the provisions of section 246, the offences may be inquired into or tried by any Court competent to inquire into or try any of the offences.
 
 ## Research and navigation

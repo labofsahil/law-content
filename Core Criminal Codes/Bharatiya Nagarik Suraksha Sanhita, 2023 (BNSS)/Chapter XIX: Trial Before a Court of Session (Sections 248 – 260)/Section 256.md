@@ -8,7 +8,6 @@ chapter: "Chapter XIX: Trial Before a Court of Session (Sections 248 – 260)"
 section: 256
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [83]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,9 +30,9 @@ aliases:
 ## Statutory text — original enactment
 
 > 256. (1) Where the accused is not acquitted under section 255, he shall be called upon to enter on his defence and adduce any evidence he may have in support thereof.
-
+>
 > (2) If the accused puts in any written statement, the Judge shall file it with the record.
-
+>
 > (3) If the accused applies for the issue of any process for compelling the attendance of any witness or the production of any document or thing, the Judge shall issue such process unless he considers, for reasons to be recorded, that such application should be refused on the ground that it is made for the purpose of vexation or delay or for defeating the ends of justice.
 
 ## Research and navigation

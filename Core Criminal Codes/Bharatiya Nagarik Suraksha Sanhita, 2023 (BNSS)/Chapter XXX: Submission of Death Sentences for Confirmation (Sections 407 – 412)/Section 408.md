@@ -8,7 +8,6 @@ chapter: "Chapter XXX: Submission of Death Sentences for Confirmation (Sections 
 section: 408
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [127]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,9 +30,9 @@ aliases:
 ## Statutory text — original enactment
 
 > 408. (1) If, when such proceedings are submitted, the High Court thinks that a further inquiry should be made into, or additional evidence taken upon, any point bearing upon the guilt or innocence of the convicted person, it may make such inquiry or take such evidence itself, or direct it to be made or taken by the Court of Session.
-
+>
 > (2) Unless the High Court otherwise directs, the presence of the convicted person may be dispensed with when such inquiry is made or such evidence is taken.
-
+>
 > (3) When the inquiry or evidence (if any) is not made or taken by the High Court, the result of such inquiry or evidence shall be certified to such Court.
 
 ## Research and navigation

@@ -8,7 +8,6 @@ chapter: "Chapter IX: Security for Keeping the Peace and for Good Behaviour (Sec
 section: 138
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [40]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,7 +30,7 @@ aliases:
 ## Statutory text — original enactment
 
 > 138. (1) If any person, in respect of whom an order requiring security is made under section 125 or section 136, is at the time such order is made, sentenced to, or undergoing a sentence of, imprisonment, the period for which such security is required shall commence on the expiration of such sentence.
-
+>
 > (2) In other cases such period shall commence on the date of such order unless the Magistrate, for sufficient reason, fixes a later date.
 
 ## Research and navigation

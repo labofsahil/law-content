@@ -8,7 +8,6 @@ chapter: "Chapter VI: Processes to Compel Appearance (Sections 63 – 93)"
 section: 73
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [22]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,15 +30,15 @@ aliases:
 ## Statutory text — original enactment
 
 > 73. (1) Any Court issuing a warrant for the arrest of any person may in its discretion direct by endorsement on the warrant that, if such person executes a bail bond with sufficient sureties for his attendance before the Court at a specified time and thereafter until otherwise directed by the Court, the officer to whom the warrant is directed shall take such security and shall release such person from custody.
-
+>
 > (2) The endorsement shall state—
-
+>
 > (a) the number of sureties;
-
+>
 > (b) the amount in which they and the person for whose arrest the warrant is issued, are to be respectively bound;
-
+>
 > (c) the time at which he is to attend before the Court.
-
+>
 > (3) Whenever security is taken under this section, the officer to whom the warrant is directed shall forward the bond to the Court.
 
 ## Research and navigation

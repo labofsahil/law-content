@@ -8,7 +8,6 @@ chapter: "Chapter XXV: Evidence in Inquiries and Trials (Sections 307 – 336)"
 section: 320
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [97]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,9 +30,9 @@ aliases:
 ## Statutory text — original enactment
 
 > 320. (1) If the witness is within the territories to which this Sanhita extends, the commission shall be directed to the Chief Judicial Magistrate within whose local jurisdiction the witness is to be found.
-
+>
 > (2) If the witness is in India, but in a State or an area to which this Sanhita does not extend, the commission shall be directed to such Court or officer as the Central Government may, by notification, specify in this behalf.
-
+>
 > (3) If the witness is in a country or place outside India and arrangements have been made by the Central Government with the Government of such country or place for taking the evidence of witnesses in relation to criminal matters, the commission shall be issued in such form, directed to such Court or officer, and sent to such authority for transmission as the Central Government may, by notification, prescribe in this behalf.
 
 ## Research and navigation

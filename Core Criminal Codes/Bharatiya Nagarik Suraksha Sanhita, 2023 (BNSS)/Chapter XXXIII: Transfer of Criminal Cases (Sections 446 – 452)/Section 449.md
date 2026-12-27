@@ -8,7 +8,6 @@ chapter: "Chapter XXXIII: Transfer of Criminal Cases (Sections 446 – 452)"
 section: 449
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [137]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,9 +30,9 @@ aliases:
 ## Statutory text — original enactment
 
 > 449. (1) A Sessions Judge may withdraw any case or appeal from, or recall any case or appeal which he has made over to a Chief Judicial Magistrate subordinate to him.
-
+>
 > (2) At any time before the trial of the case or the hearing of the appeal has commenced before the Additional Sessions Judge, a Sessions Judge may recall any case or appeal which he has made over to any Additional Sessions Judge.
-
+>
 > (3) Where a Sessions Judge withdraws or recalls case or appeal under sub-section (1) or sub-section (2), he may either try the case in his own Court or hear the appeal himself, or make it over in accordance with the provisions of this Sanhita to another Court for trial or hearing, as the case may be.
 
 ## Research and navigation

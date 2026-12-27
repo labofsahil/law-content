@@ -8,7 +8,6 @@ chapter: "Chapter XI: Maintenance of Public Order and Tranquillity (Sections 148
 section: 154
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [47]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,9 +30,9 @@ aliases:
 ## Statutory text — original enactment
 
 > 154. The person against whom such order is made shall—
-
+>
 > (a) perform, within the time and in the manner specified in the order, the act directed thereby; or
-
+>
 > (b) appear in accordance with such order and show cause against the same; and such appearance or hearing may be permitted through audio-video conferencing.
 
 ## Research and navigation

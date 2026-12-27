@@ -8,7 +8,6 @@ chapter: "Chapter XXIV: Attendance of Persons Confined or Detained in Prisons (S
 section: 301
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [93]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,13 +30,13 @@ aliases:
 ## Statutory text — original enactment
 
 > 301. In this Chapter,—
-
+>
 > (a) "detained" includes detained under any law providing for preventive detention;
-
+>
 > (b) "prison" includes,—
-
+>
 > (i) any place which has been declared by the State Government, by general or special order, to be a subsidiary jail;
-
+>
 > (ii) any reformatory, Borstal institution or other institution of a like nature.
 
 ## Research and navigation

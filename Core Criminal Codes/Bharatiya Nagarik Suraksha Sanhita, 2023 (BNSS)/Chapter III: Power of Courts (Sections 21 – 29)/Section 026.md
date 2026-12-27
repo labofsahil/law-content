@@ -8,7 +8,6 @@ chapter: "Chapter III: Power of Courts (Sections 21 – 29)"
 section: 26
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [10]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,7 +30,7 @@ aliases:
 ## Statutory text — original enactment
 
 > 26. (1) In conferring powers under this Sanhita, the High Court or the State Government, as the case may be, may, by order, empower persons specially by name or in virtue of their offices or classes of officials generally be their official titles.
-
+>
 > (2) Every such order shall take effect from the date on which it is communicated to the person so empowered.
 
 ## Research and navigation

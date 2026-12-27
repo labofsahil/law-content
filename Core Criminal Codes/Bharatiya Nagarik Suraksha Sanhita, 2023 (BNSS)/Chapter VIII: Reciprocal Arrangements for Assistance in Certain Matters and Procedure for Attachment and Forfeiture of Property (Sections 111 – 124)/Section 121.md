@@ -8,7 +8,6 @@ chapter: "Chapter VIII: Reciprocal Arrangements for Assistance in Certain Matter
 section: 121
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [35, 36]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,9 +30,9 @@ aliases:
 ## Statutory text — original enactment
 
 > 121. (1) Where the Court makes a declaration that any property stands forfeited to the Central Government under section 120 and it is a case where the source of only a part of such property has not been proved to the satisfaction of the Court, it shall make an order giving an option to the person affected to pay, in lieu of forfeiture, a fine equal to the market value of such part.
-
+>
 > (2) Before making an order imposing a fine under sub-section (1), the person affected shall be given a reasonable opportunity of being heard.
-
+>
 > (3) Where the person affected pays the fine due under sub-section (1), within such time as may be allowed in that behalf, the Court may, by order, revoke the declaration of forfeiture under section 120 and thereupon such property shall stand released.
 
 ## Research and navigation

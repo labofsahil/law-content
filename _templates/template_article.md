@@ -1,11 +1,14 @@
 ---
 title: "Article {{article_number}}: {{official_heading}}"
 draft: true
+domain: "constitution"
+content_type: "editorial-summary"
 statute: Constitution
 part: "{{verified_part}}"
 article: "{{article_number}}"
 source_url: "{{official_source_url}}"
 source_edition: "{{official_edition_date}}"
+reviewed_on: "{{YYYY-MM-DD}}"
 review_status: "draft — sources and application require verification"
 tags:
   - constitutional-law

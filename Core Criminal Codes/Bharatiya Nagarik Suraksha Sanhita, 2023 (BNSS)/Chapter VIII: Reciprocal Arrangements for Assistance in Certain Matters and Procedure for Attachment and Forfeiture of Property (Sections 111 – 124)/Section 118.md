@@ -8,7 +8,6 @@ chapter: "Chapter VIII: Reciprocal Arrangements for Assistance in Certain Matter
 section: 118
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [35]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,9 +30,9 @@ aliases:
 ## Statutory text — original enactment
 
 > 118. (1) The Court may appoint the District Magistrate of the area where the property is situated, or any other officer that may be nominated by the District Magistrate, to perform the functions of an Administrator of such property.
-
+>
 > (2) The Administrator appointed under sub-section (1) shall receive and manage the property in relation to which the order has been made under sub-section (1) of section 117 or under section 120 in such manner and subject to such conditions as may be specified by the Central Government.
-
+>
 > (3) The Administrator shall also take such measures, as the Central Government may direct, to dispose of the property which is forfeited to the Central Government.
 
 ## Research and navigation

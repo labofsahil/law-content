@@ -8,7 +8,6 @@ chapter: "Chapter XXVI: General Provisions as to Inquiries and Trials (Sections 
 section: 359
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [108, 109, 110, 111, 112]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -93,19 +92,19 @@ The two statutory tables below have been reconstructed in reading order. Their c
 | Defamation against the President or the Vice-President or the Governor of the State or the Administrator of the Union territory or a Minister in respect of his public functions when instituted upon a complaint made by the public prosecutor. | 356(2)        | The person defamed.                                                                   |
 
 > (3) When an offence is compoundable under this section, the abetment of such offence or an attempt to commit such offence (when such attempt is itself an offence) or where the accused is liable under sub-section (5) of section 3 or section 190 of the Bharatiya Nyaya Sanhita, 2023, may be compounded in like manner.
-
+>
 > (4) (a) When the person who would otherwise be competent to compound an offence under this section is a child or of unsound mind, any person competent to contract on his behalf may, with the permission of the Court, compound such offence;
-
+>
 > (b) When the person who would otherwise be competent to compound an offence under this section is dead, the legal representative, as defined in the Code of Civil Procedure, 1908 of such person may, with the consent of the Court, compound such offence.
-
+>
 > (5) When the accused has been committed for trial or when he has been convicted and an appeal is pending, no composition for the offence shall be allowed without the leave of the Court to which he is committed, or, as the case may be, before which the appeal is to be heard.
-
+>
 > (6) A High Court or Court of Session acting in the exercise of its powers of revision under section 442 may allow any person to compound any offence which such person is competent to compound under this section.
-
+>
 > (7) No offence shall be compounded if the accused is, by reason of a previous conviction, liable either to enhanced punishment or to a punishment of a different kind for such offence.
-
+>
 > (8) The composition of an offence under this section shall have the effect of an acquittal of the accused with whom the offence has been compounded.
-
+>
 > (9) No offence shall be compounded except as provided by this section.
 
 ## Practice notes

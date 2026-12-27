@@ -67,7 +67,7 @@ Two practical consequences follow for every file:
 | Goa (`GA`) | State | Panaji | Bombay High Court (Principal: Mumbai; Permanent Bench: Panaji) | [[State and UT Laws/States/Goa\|Goa]] | [India Code](https://www.indiacode.nic.in/) / [Bombay HC](https://bombayhighcourt.gov.in) |
 | Gujarat (`GJ`) | State | Gandhinagar | High Court of Gujarat (Ahmedabad) | [[State and UT Laws/States/Gujarat\|Gujarat]] | [India Code](https://www.indiacode.nic.in/) |
 | Haryana (`HR`) | State | Chandigarh | Punjab and Haryana High Court (Chandigarh) | [[State and UT Laws/States/Haryana\|Haryana]] | [India Code](https://www.indiacode.nic.in/) |
-| Himachal Pradesh (`HP`) | State | Shimla (Dharamshala winter) | High Court of Himachal Pradesh (Shimla) | [[State and UT Laws/States/Himachal Pradesh\|Himachal Pradesh]] | [India Code](https://www.indiacode.nic.in/) |
+| Himachal Pradesh (`HP`) | State | Shimla (summer) / Dharamshala (winter) | High Court of Himachal Pradesh (Shimla) | [[State and UT Laws/States/Himachal Pradesh\|Himachal Pradesh]] | [India Code](https://www.indiacode.nic.in/) |
 | Jharkhand (`JH`) | State | Ranchi | High Court of Jharkhand (Ranchi) | [[State and UT Laws/States/Jharkhand\|Jharkhand]] | [India Code](https://www.indiacode.nic.in/) |
 | Karnataka (`KA`) | State | Bengaluru | High Court of Karnataka (Bengaluru; Permanent Benches: Dharwad, Kalaburagi) | [[State and UT Laws/States/Karnataka\|Karnataka]] | [India Code](https://www.indiacode.nic.in/) |
 | Kerala (`KL`) | State | Thiruvananthapuram | High Court of Kerala (Ernakulam, Kochi) | [[State and UT Laws/States/Kerala\|Kerala]] | [India Code](https://www.indiacode.nic.in/) |
@@ -90,7 +90,7 @@ Two practical consequences follow for every file:
 | Andaman and Nicobar Islands (`AN`) | Union Territory | Sri Vijaya Puram (formerly Port Blair) | Calcutta High Court (Circuit Bench: Sri Vijaya Puram) | [[State and UT Laws/Union Territories/Andaman and Nicobar Islands\|Andaman and Nicobar Islands]] | [India Code](https://www.indiacode.nic.in/) |
 | Chandigarh (`CH`) | Union Territory | Chandigarh | Punjab and Haryana High Court (Chandigarh) | [[State and UT Laws/Union Territories/Chandigarh\|Chandigarh]] | [India Code](https://www.indiacode.nic.in/) |
 | Dadra and Nagar Haveli and Daman and Diu (`DN`) | Union Territory | Daman | Bombay High Court (Mumbai) | [[State and UT Laws/Union Territories/Dadra and Nagar Haveli and Daman and Diu\|Dadra and Nagar Haveli and Daman and Diu]] | [India Code](https://www.indiacode.nic.in/) / [Bombay HC](https://bombayhighcourt.gov.in) |
-| Delhi (`DL`) | Union Territory (NCT) | New Delhi | High Court of Delhi (New Delhi) | [[State and UT Laws/Union Territories/Delhi (NCT)\|Delhi (NCT)]] | [India Code](https://www.indiacode.nic.in/) |
+| Delhi (`DL`) | Union Territory (NCT) | New Delhi | Delhi High Court (New Delhi) | [[State and UT Laws/Union Territories/Delhi (NCT)\|Delhi (NCT)]] | [India Code](https://www.indiacode.nic.in/) |
 | Jammu and Kashmir (`JK`) | Union Territory | Srinagar (summer) / Jammu (winter) | High Court of Jammu & Kashmir and Ladakh (Srinagar & Jammu) | [[State and UT Laws/Union Territories/Jammu and Kashmir\|Jammu and Kashmir]] | [India Code](https://www.indiacode.nic.in/) |
 | Ladakh (`LA`) | Union Territory | Leh | High Court of Jammu & Kashmir and Ladakh (Srinagar & Jammu) | [[State and UT Laws/Union Territories/Ladakh\|Ladakh]] | [India Code](https://www.indiacode.nic.in/) |
 | Lakshadweep (`LD`) | Union Territory | Kavaratti | High Court of Kerala (Ernakulam, Kochi) | [[State and UT Laws/Union Territories/Lakshadweep\|Lakshadweep]] | [India Code](https://www.indiacode.nic.in/) |
@@ -105,7 +105,7 @@ Two practical consequences follow for every file:
 
 ## Related notes
 
-- [[index|Indian Criminal and Constitutional Law]]
+- [[index|Indian Law Reference Portal]]
 - [[Commencement and Transitional Law]]
 - [[Core Criminal Codes/Total Overview|Core Criminal Codes — Overview]]
 - [[State and UT Laws/State Law Comparison Matrix|State Law Comparison Matrix]]

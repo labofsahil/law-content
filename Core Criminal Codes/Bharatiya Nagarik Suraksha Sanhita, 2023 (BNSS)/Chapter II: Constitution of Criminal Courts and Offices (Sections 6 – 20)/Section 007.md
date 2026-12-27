@@ -8,7 +8,6 @@ chapter: "Chapter II: Constitution of Criminal Courts and Offices (Sections 6 â€
 section: 7
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [4]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,11 +30,11 @@ aliases:
 ## Statutory text â€” original enactment
 
 > 7. (1) Every State shall be a sessions division or shall consist of sessions divisions; and every sessions divisions shall, for the purposes of this Sanhita, be a district or consist of districts.
-
+>
 > (2) The State Government may, after consultation with the High Court, alter the limits or the number of such divisions and districts.
-
+>
 > (3) The State Government may, after consultation with the High Court, divide any district into sub-divisions and may alter the limits or the number of such sub-divisions.
-
+>
 > (4) The sessions divisions, districts and sub-divisions existing in a State at the commencement of this Sanhita, shall be deemed to have been formed under this section.
 
 ## Research and navigation

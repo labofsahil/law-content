@@ -8,7 +8,6 @@ chapter: "Chapter XXVII: Provisions as to Accused Persons of Unsound Mind (Secti
 section: 374
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [117]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,19 +30,19 @@ aliases:
 ## Statutory text — original enactment
 
 > 374. (1) Whenever the finding states that the accused person committed the act alleged, the Magistrate or Court before whom or which the trial has been held, shall, if such act would, but for the incapacity found, have constituted an offence,—
-
+>
 > (a) order such person to be detained in safe custody in such place and manner as the Magistrate or Court thinks fit; or
-
+>
 > (b) order such person to be delivered to any relative or friend of such person.
-
+>
 > (2) No order for the detention of the accused in a public mental health establishment shall be made under clause (a) of sub-section (1) otherwise than in accordance with such rules as the State Government may have made under the Mental Healthcare Act, 2017.
-
+>
 > (3) No order for the delivery of the accused to a relative or friend shall be made under clause (b) of sub-section (1) except upon the application of such relative or friend and on his giving security to the satisfaction of the Magistrate or Court that the person delivered shall—
-
+>
 > (a) be properly taken care of and prevented from doing injury to himself or to any other person;
-
+>
 > (b) be produced for the inspection of such officer, and at such times and places, as the State Government may direct.
-
+>
 > (4) The Magistrate or Court shall report to the State Government the action taken under sub-section (1).
 
 ## Research and navigation

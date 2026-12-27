@@ -9,6 +9,9 @@ tags:
   - "commencement"
   - "research-guide"
   - "transition"
+aliases:
+  - "Commencement Guide"
+  - "Transitional Law"
 ---
 
 # Commencement and Transitional Law

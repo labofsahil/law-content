@@ -8,7 +8,6 @@ chapter: "Chapter XXXVIII: Limitation for Taking Cognizance of Certain Offences 
 section: 514
 act_number: "46 of 2023"
 source_url: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
-source: "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf"
 source_pages: [153, 154]
 text_status: "Machine-assisted transcription of the original 2023 Gazette"
 audit_date: "2026-10-25"
@@ -31,17 +30,17 @@ aliases:
 ## Statutory text — original enactment
 
 > 514. (1) Except as otherwise provided in this Sanhita, no Court shall take cognizance of an offence of the category specified in sub-section (2), after the expiry of the period of limitation.
-
+>
 > (2) The period of limitation shall be—
-
+>
 > (a) six months, if the offence is punishable with fine only;
-
+>
 > (b) one year, if the offence is punishable with imprisonment for a term not exceeding one year;
-
+>
 > (c) three years, if the offence is punishable with imprisonment for a term exceeding one year but not exceeding three years.
-
+>
 > (3) For the purposes of this section, the period of limitation, in relation to offences which may be tried together, shall be determined with reference to the offence which is punishable with the more severe punishment or, as the case may be, the most severe punishment.
-
+>
 > Explanation.—For the purpose of computing the period of limitation, the relevant date shall be the date of filing complaint under section 223 or the date of recording of information under section 173.
 
 ## Research and navigation
